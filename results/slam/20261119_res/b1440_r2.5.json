@@ -1,0 +1,21 @@
+{
+  "label": "b1440_r2.5",
+  "duration_s": 40.0,
+  "scan_hz": 8.88,
+  "processed_scans": 356,
+  "processed_hz": 8.9,
+  "processed_frac_of_scans": 1.003,
+  "scan_to_pose_ms_median": 72.6,
+  "scan_to_pose_ms_p95": 95.7,
+  "scan_to_pose_ms_max": 117.7,
+  "map_updates": 40,
+  "map_period_s_mean": 1.0,
+  "map_period_s_max": 1.01,
+  "map_size_last": [
+    93,
+    88
+  ],
+  "slam_cpu_pct": 114.7,
+  "slam_rss_mb_last": 61.5,
+  "load1": 2.03
+}

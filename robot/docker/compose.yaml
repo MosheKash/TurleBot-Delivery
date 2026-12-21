@@ -1,0 +1,23 @@
+services:
+  ros2:
+    build: .
+    image: ros2-humble-tb3
+    container_name: ros2_humble
+    restart: unless-stopped        # starts on boot with the Docker service
+    network_mode: host             # ROS 2 DDS discovery on the LAN
+    ipc: host
+    pid: host
+    privileged: true               # full access to all devices on the Pi
+    volumes:
+      - /dev:/dev
+      - /run/udev:/run/udev:ro
+      - /home/ubuntu/ros2_ws:/root/ros2_ws
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw   # local X sockets (if a display is ever attached)
+      - /home/ubuntu:/host_home:ro         # for ~/.Xauthority written by ssh -X
+    environment:
+      - ROS_DOMAIN_ID=30
+      - TURTLEBOT3_MODEL=burger
+      - LDS_MODEL=LDS-02
+      - XAUTHORITY=/host_home/.Xauthority
+      - QT_X11_NO_MITSHM=1                 # MIT-SHM does not work over ssh -X
+      - LIBGL_ALWAYS_SOFTWARE=1            # llvmpipe; remote X has no DRI

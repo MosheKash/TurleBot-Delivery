@@ -1,0 +1,14 @@
+# Example /etc/netplan file for the Pi: join a hotspot and also hold a fixed address on it,
+# so the Pi is always at .13 (the Jetson is .14). DHCP stays on alongside the static address.
+# Apply: sudo netplan generate && sudo netplan apply   (over SSH: nohup sudo netplan apply &)
+# Netplan 0.104 (Ubuntu 20.04) cannot set addresses per access point, so with several hotspots
+# every static address is added on every network; that is harmless.
+network:
+  version: 2
+  wifis:
+    wlan0:
+      dhcp4: yes
+      addresses: [192.168.137.13/24]
+      access-points:
+        "YOUR-HOTSPOT-SSID":
+          password: "YOUR-PASSWORD"

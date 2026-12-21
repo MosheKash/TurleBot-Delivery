@@ -1,0 +1,35 @@
+{
+  "device": "cpu",
+  "audio_s": 11.0,
+  "chunk_ms": 200,
+  "models": {
+    "vosk-model-small-en-us-0.15": {
+      "load_s": 2.8118160579997493,
+      "transcribe": {
+        "median_ms": 3421.2987560003967,
+        "min_ms": 3298.5431679999238,
+        "max_ms": 3465.1837250003155
+      },
+      "rtf": 0.3110271596363997,
+      "chunk_median_ms": 45.9068890004346,
+      "chunk_p95_ms": 202.44207399991865,
+      "chunk_max_ms": 343.74455800025316,
+      "final_result_ms": 23.08443400033866,
+      "text": "and so my fellow americans ask not what your country can do for you ask what you can do for your country"
+    },
+    "vosk-model-en-us-0.22-lgraph": {
+      "load_s": 5.49694851500044,
+      "transcribe": {
+        "median_ms": 18518.24734499951,
+        "min_ms": 18448.429038999166,
+        "max_ms": 18853.20819899971
+      },
+      "rtf": 1.6834770313635916,
+      "chunk_median_ms": 210.60178100015037,
+      "chunk_p95_ms": 924.3826020001507,
+      "chunk_max_ms": 2695.7522570000947,
+      "final_result_ms": 343.23707400017156,
+      "text": "and so my fellow american ask not what your country can do for you ask what you can do for your country"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+0.55.942.129 E CUDA error: CUBLAS_STATUS_NOT_INITIALIZED
+/home/admin/llama.cpp/ggml/src/ggml-cuda/ggml-cuda.cu:111: CUDA error
+#3  0x0000ffffb4bd8f0c in ggml_cuda_error(char const*, char const*, char const*, int, char const*) () from /home/admin/llama.cpp/build/bin/libggml-cuda.so.0

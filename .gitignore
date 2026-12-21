@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# colcon
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Secrets: cloud LLM keys live only on the Jetson
+llm_keys.env
+
+# Model weights and large data (download or record them; see docs/setup.md)
+*.gguf
+*.bin
+*.onnx
+*.engine
+*.whl
+*.db3
+*.npz
+*.npy
+models/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Test fixtures (small recorded drives used by slam_tools and arena_nav tests)
+!ros2_ws/src/slam_tools/test/data/*.npz
+!ros2_ws/src/slam_tools/test/data/*.npy
+
+# demo video: extracted bag, frame sequences, caches
+demo/build/
+
+# Raw data is tracked (Git LFS, see .gitattributes)
+!data/**
+data/**/__pycache__/
+
+# Benchmark inputs copied from data/jetson
+jetson/inference/bench/data/
+jetson/inference/bench2/data/

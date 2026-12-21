@@ -1,0 +1,15 @@
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+0.52.880.724 E /home/admin/llama.cpp/ggml/src/ggml-cuda/ggml-cuda.cu:111: CUDA error
+CUDA error: out of memory
+#3  0x0000ffff929eaf0c in ggml_cuda_error(char const*, char const*, char const*, int, char const*) () from /home/admin/llama.cpp/build/bin/libggml-cuda.so.0

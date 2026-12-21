@@ -1,0 +1,35 @@
+{
+  "device": "cpu",
+  "audio_s": 3.0,
+  "chunk_ms": 200,
+  "models": {
+    "vosk-model-small-en-us-0.15": {
+      "load_s": 2.8741934429999674,
+      "transcribe": {
+        "median_ms": 1536.1724180002057,
+        "min_ms": 1499.0543919993797,
+        "max_ms": 1576.5915370002404
+      },
+      "rtf": 0.5120574726667352,
+      "chunk_median_ms": 65.37423000008857,
+      "chunk_p95_ms": 326.6664370003127,
+      "chunk_max_ms": 347.5081120004688,
+      "final_result_ms": 65.0645239993537,
+      "text": "and so my fellow americans"
+    },
+    "vosk-model-en-us-0.22-lgraph": {
+      "load_s": 5.706690648999938,
+      "transcribe": {
+        "median_ms": 9569.430281999303,
+        "min_ms": 9489.304925000397,
+        "max_ms": 9918.565429999944
+      },
+      "rtf": 3.1898100939997676,
+      "chunk_median_ms": 285.6225949999498,
+      "chunk_p95_ms": 2682.450166000308,
+      "chunk_max_ms": 2826.506538999638,
+      "final_result_ms": 854.2497370008277,
+      "text": "and so my fellow america"
+    }
+  }
+}

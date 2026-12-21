@@ -1,0 +1,14 @@
+semantic_mapper:
+  ros__parameters:
+    # Fitted 2026-12-08 on drive_20261208_201513 (analysis/automap/bag_sem.py + sem_replay/): with
+    # hfov 50 / yaw 0 / y -0.04 house lidar points fell outside their boxes (red labeled obstacle,
+    # 51-73% of house votes right); these put 93-99% right and label all 4 houses. Broad optimum:
+    # yaw 4-8 and hfov 42-52 all work (yaw 8 with y -0.04 is about as good). Not measured by hand.
+    hfov_deg: 48.0
+    camera_x: 0.12          # m in base_link
+    camera_y: 0.0
+    camera_yaw_deg: 6.0     # left positive: the camera points ~6 deg left
+    camera_lag_s: 0.0       # NOT measured yet
+    max_turn_rate: 0.2      # rad/s; faster frames are skipped
+    min_votes: 4.0
+    port: 8766

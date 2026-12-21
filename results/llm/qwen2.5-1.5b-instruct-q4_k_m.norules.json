@@ -1,0 +1,1272 @@
+[
+ {
+  "text": "Red, blue, green.",
+  "context": "",
+  "intent": "new_order",
+  "stops": [
+   {
+    "color": "red",
+    "number": -1
+   },
+   {
+    "color": "blue",
+    "number": -1
+   },
+   {
+    "color": "green",
+    "number": -1
+   }
+  ],
+  "got": {
+   "intent": "new_order",
+   "stops": [
+    {
+     "color": "red",
+     "number": -1
+    },
+    {
+     "color": "blue",
+     "number": -1
+    },
+    {
+     "color": "green",
+     "number": -1
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 1.76
+ },
+ {
+  "text": "Red three, then yellow one.",
+  "context": "",
+  "intent": "new_order",
+  "stops": [
+   {
+    "color": "red",
+    "number": 3
+   },
+   {
+    "color": "yellow",
+    "number": 1
+   }
+  ],
+  "got": {
+   "intent": "new_order",
+   "stops": [
+    {
+     "color": "red",
+     "number": 3
+    },
+    {
+     "color": "yellow",
+     "number": 1
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 1.788
+ },
+ {
+  "text": "Go to the purple house.",
+  "context": "",
+  "intent": "new_order",
+  "stops": [
+   {
+    "color": "purple",
+    "number": -1
+   }
+  ],
+  "got": {
+   "intent": "new_order",
+   "stops": [
+    {
+     "color": "purple",
+     "number": -1
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 1.087
+ },
+ {
+  "text": "Um, okay, so I need you to go to the red house first, and then the blue one.",
+  "context": "",
+  "intent": "new_order",
+  "stops": [
+   {
+    "color": "red",
+    "number": -1
+   },
+   {
+    "color": "blue",
+    "number": -1
+   }
+  ],
+  "got": {
+   "intent": "new_order",
+   "stops": [
+    {
+     "color": "red",
+     "number": -1
+    },
+    {
+     "color": "blue",
+     "number": -1
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 1.384
+ },
+ {
+  "text": "Can you deliver this package to the green house, please?",
+  "context": "",
+  "intent": "new_order",
+  "stops": [
+   {
+    "color": "green",
+    "number": -1
+   }
+  ],
+  "got": {
+   "intent": "new_order",
+   "stops": [
+    {
+     "color": "green",
+     "number": -1
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 1.081
+ },
+ {
+  "text": "Alright buddy, start with orange, then hit yellow, and finish at red.",
+  "context": "",
+  "intent": "new_order",
+  "stops": [
+   {
+    "color": "orange",
+    "number": -1
+   },
+   {
+    "color": "yellow",
+    "number": -1
+   },
+   {
+    "color": "red",
+    "number": -1
+   }
+  ],
+  "got": {
+   "intent": "new_order",
+   "stops": [
+    {
+     "color": "orange",
+     "number": -1
+    },
+    {
+     "color": "yellow",
+     "number": -1
+    },
+    {
+     "color": "red",
+     "number": -1
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 1.584
+ },
+ {
+  "text": "First stop is blue number two, second stop is red number five.",
+  "context": "",
+  "intent": "new_order",
+  "stops": [
+   {
+    "color": "blue",
+    "number": 2
+   },
+   {
+    "color": "red",
+    "number": 5
+   }
+  ],
+  "got": {
+   "intent": "new_order",
+   "stops": [
+    {
+     "color": "blue",
+     "number": 2
+    },
+    {
+     "color": "red",
+     "number": 5
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 1.808
+ },
+ {
+  "text": "I have packages for the yellow house and the purple house.",
+  "context": "",
+  "intent": "new_order",
+  "stops": [
+   {
+    "color": "yellow",
+    "number": -1
+   },
+   {
+    "color": "purple",
+    "number": -1
+   }
+  ],
+  "got": {
+   "intent": "new_order",
+   "stops": [
+    {
+     "color": "yellow",
+     "number": -1
+    },
+    {
+     "color": "purple",
+     "number": -1
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 1.356
+ },
+ {
+  "text": "Take it to house number 4, the green one.",
+  "context": "",
+  "intent": "new_order",
+  "stops": [
+   {
+    "color": "green",
+    "number": 4
+   }
+  ],
+  "got": {
+   "intent": "new_order",
+   "stops": [
+    {
+     "color": "green",
+     "number": 4
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 1.331
+ },
+ {
+  "text": "Deliver to red 1, red 2, and then blue.",
+  "context": "",
+  "intent": "new_order",
+  "stops": [
+   {
+    "color": "red",
+    "number": 1
+   },
+   {
+    "color": "red",
+    "number": 2
+   },
+   {
+    "color": "blue",
+    "number": -1
+   }
+  ],
+  "got": {
+   "intent": "new_order",
+   "stops": [
+    {
+     "color": "red",
+     "number": 1
+    },
+    {
+     "color": "red",
+     "number": 2
+    },
+    {
+     "color": "blue",
+     "number": -1
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 2.114
+ },
+ {
+  "text": "So, uh, the route today is green, then orange, then blue, okay?",
+  "context": "",
+  "intent": "new_order",
+  "stops": [
+   {
+    "color": "green",
+    "number": -1
+   },
+   {
+    "color": "orange",
+    "number": -1
+   },
+   {
+    "color": "blue",
+    "number": -1
+   }
+  ],
+  "got": {
+   "intent": "new_order",
+   "stops": [
+    {
+     "color": "green",
+     "number": -1
+    },
+    {
+     "color": "orange",
+     "number": -1
+    },
+    {
+     "color": "blue",
+     "number": -1
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 1.621
+ },
+ {
+  "text": "Please visit the blue house with the number seven on it.",
+  "context": "",
+  "intent": "new_order",
+  "stops": [
+   {
+    "color": "blue",
+    "number": 7
+   }
+  ],
+  "got": {
+   "intent": "new_order",
+   "stops": [
+    {
+     "color": "blue",
+     "number": 7
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 1.307
+ },
+ {
+  "text": "Head over to yellow and after that go to green.",
+  "context": "",
+  "intent": "new_order",
+  "stops": [
+   {
+    "color": "yellow",
+    "number": -1
+   },
+   {
+    "color": "green",
+    "number": -1
+   }
+  ],
+  "got": {
+   "intent": "new_order",
+   "stops": [
+    {
+     "color": "yellow",
+     "number": -1
+    },
+    {
+     "color": "green",
+     "number": -1
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 1.34
+ },
+ {
+  "text": "Okay robot, your deliveries are red, then green, then purple.",
+  "context": "",
+  "intent": "new_order",
+  "stops": [
+   {
+    "color": "red",
+    "number": -1
+   },
+   {
+    "color": "green",
+    "number": -1
+   },
+   {
+    "color": "purple",
+    "number": -1
+   }
+  ],
+  "got": {
+   "intent": "new_order",
+   "stops": [
+    {
+     "color": "red",
+     "number": -1
+    },
+    {
+     "color": "green",
+     "number": -1
+    },
+    {
+     "color": "purple",
+     "number": -1
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 1.613
+ },
+ {
+  "text": "Go to red, no wait, blue.",
+  "context": "",
+  "intent": "new_order",
+  "stops": [
+   {
+    "color": "blue",
+    "number": -1
+   }
+  ],
+  "got": {
+   "intent": "new_order",
+   "stops": [
+    {
+     "color": "red",
+     "number": -1
+    },
+    {
+     "color": "blue",
+     "number": -1
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": false,
+  "error": null,
+  "time_s": 1.387
+ },
+ {
+  "text": "Green then yellow, sorry, I meant green then orange.",
+  "context": "",
+  "intent": "new_order",
+  "stops": [
+   {
+    "color": "green",
+    "number": -1
+   },
+   {
+    "color": "orange",
+    "number": -1
+   }
+  ],
+  "got": {
+   "intent": "new_order",
+   "stops": [
+    {
+     "color": "green",
+     "number": -1
+    },
+    {
+     "color": "orange",
+     "number": -1
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 1.372
+ },
+ {
+  "text": "Red three, actually make that red four.",
+  "context": "",
+  "intent": "new_order",
+  "stops": [
+   {
+    "color": "red",
+    "number": 4
+   }
+  ],
+  "got": {
+   "intent": "new_order",
+   "stops": [
+    {
+     "color": "red",
+     "number": 4
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 1.286
+ },
+ {
+  "text": "Start at purple, um, no, start at blue, then purple.",
+  "context": "",
+  "intent": "new_order",
+  "stops": [
+   {
+    "color": "blue",
+    "number": -1
+   },
+   {
+    "color": "purple",
+    "number": -1
+   }
+  ],
+  "got": {
+   "intent": "new_order",
+   "stops": [
+    {
+     "color": "blue",
+     "number": -1
+    },
+    {
+     "color": "purple",
+     "number": -1
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 1.377
+ },
+ {
+  "text": "Also stop by the yellow house at the end.",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "add_stops",
+  "stops": [
+   {
+    "color": "yellow",
+    "number": -1
+   }
+  ],
+  "got": {
+   "intent": "add_stops",
+   "stops": [
+    {
+     "color": "yellow",
+     "number": -1
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 1.975
+ },
+ {
+  "text": "Add orange to the list.",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "add_stops",
+  "stops": [
+   {
+    "color": "orange",
+    "number": -1
+   }
+  ],
+  "got": {
+   "intent": "add_stops",
+   "stops": [
+    {
+     "color": "orange",
+     "number": -1
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 1.137
+ },
+ {
+  "text": "Before you go to blue, swing by purple.",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "add_stops",
+  "stops": [
+   {
+    "color": "purple",
+    "number": -1
+   }
+  ],
+  "got": {
+   "intent": "add_stops",
+   "stops": [
+    {
+     "color": "purple",
+     "number": -1
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 1.137
+ },
+ {
+  "text": "There is one more package, for green number 6.",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "add_stops",
+  "stops": [
+   {
+    "color": "green",
+    "number": 6
+   }
+  ],
+  "got": {
+   "intent": "new_order",
+   "stops": [
+    {
+     "color": "green",
+     "number": 6
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": false,
+  "error": null,
+  "time_s": 1.344
+ },
+ {
+  "text": "Skip the green house.",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "remove_stop",
+  "stops": [
+   {
+    "color": "green",
+    "number": -1
+   }
+  ],
+  "got": {
+   "intent": "remove_stop",
+   "stops": [
+    {
+     "color": "green",
+     "number": -1
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 1.085
+ },
+ {
+  "text": "Never mind about blue three, they are not home.",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "remove_stop",
+  "stops": [
+   {
+    "color": "blue",
+    "number": 3
+   }
+  ],
+  "got": {
+   "intent": "none",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": false,
+  "error": null,
+  "time_s": 0.802
+ },
+ {
+  "text": "Take red off the list.",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "remove_stop",
+  "stops": [
+   {
+    "color": "red",
+    "number": -1
+   }
+  ],
+  "got": {
+   "intent": "remove_stop",
+   "stops": [
+    {
+     "color": "red",
+     "number": -1
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 1.087
+ },
+ {
+  "text": "Don't go to the blue one anymore.",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "remove_stop",
+  "stops": [
+   {
+    "color": "blue",
+    "number": -1
+   }
+  ],
+  "got": {
+   "intent": "remove_stop",
+   "stops": [
+    {
+     "color": "blue",
+     "number": -1
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 1.096
+ },
+ {
+  "text": "Cancel the whole order.",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "cancel_order",
+  "stops": [],
+  "got": {
+   "intent": "cancel_order",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 0.836
+ },
+ {
+  "text": "The customer cancelled, forget all the deliveries.",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "cancel_order",
+  "stops": [],
+  "got": {
+   "intent": "cancel_order",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 0.846
+ },
+ {
+  "text": "Scrap everything.",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "cancel_order",
+  "stops": [],
+  "got": {
+   "intent": "cancel_order",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 0.842
+ },
+ {
+  "text": "Stop!",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "stop",
+  "stops": [],
+  "got": {
+   "intent": "stop",
+   "stops": [],
+   "position": -1
+  },
+  "source": "keyword",
+  "ok": true,
+  "error": null,
+  "time_s": 0.0
+ },
+ {
+  "text": "Halt.",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "stop",
+  "stops": [],
+  "got": {
+   "intent": "stop",
+   "stops": [],
+   "position": -1
+  },
+  "source": "keyword",
+  "ok": true,
+  "error": null,
+  "time_s": 0.0
+ },
+ {
+  "text": "Hold on a second, stop right there.",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "stop",
+  "stops": [],
+  "got": {
+   "intent": "stop",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 1.039
+ },
+ {
+  "text": "Whoa whoa whoa, hold up.",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "stop",
+  "stops": [],
+  "got": {
+   "intent": "none",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": false,
+  "error": null,
+  "time_s": 0.783
+ },
+ {
+  "text": "Okay, keep going.",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "resume",
+  "stops": [],
+  "got": {
+   "intent": "none",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": false,
+  "error": null,
+  "time_s": 0.788
+ },
+ {
+  "text": "You can continue now.",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "resume",
+  "stops": [],
+  "got": {
+   "intent": "none",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": false,
+  "error": null,
+  "time_s": 0.792
+ },
+ {
+  "text": "Go ahead and carry on with the route.",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "resume",
+  "stops": [],
+  "got": {
+   "intent": "none",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": false,
+  "error": null,
+  "time_s": 0.784
+ },
+ {
+  "text": "Come back home.",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "return_home",
+  "stops": [],
+  "got": {
+   "intent": "return_home",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 0.81
+ },
+ {
+  "text": "All drivers return to base.",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "return_home",
+  "stops": [],
+  "got": {
+   "intent": "return_home",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 0.823
+ },
+ {
+  "text": "Head back to the start, we are done for today.",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "return_home",
+  "stops": [],
+  "got": {
+   "intent": "return_home",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 0.853
+ },
+ {
+  "text": "Confirm.",
+  "context": "You asked the user to confirm: red, blue.",
+  "intent": "confirm",
+  "stops": [],
+  "got": {
+   "intent": "confirm",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 1.459
+ },
+ {
+  "text": "Yes.",
+  "context": "You asked the user to confirm: red, blue.",
+  "intent": "confirm",
+  "stops": [],
+  "got": {
+   "intent": "none",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": false,
+  "error": null,
+  "time_s": 0.783
+ },
+ {
+  "text": "Yeah, that's right.",
+  "context": "You asked the user to confirm: red, blue.",
+  "intent": "confirm",
+  "stops": [],
+  "got": {
+   "intent": "none",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": false,
+  "error": null,
+  "time_s": 0.751
+ },
+ {
+  "text": "Sounds good, go for it.",
+  "context": "You asked the user to confirm: red, blue.",
+  "intent": "confirm",
+  "stops": [],
+  "got": {
+   "intent": "none",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": false,
+  "error": null,
+  "time_s": 0.75
+ },
+ {
+  "text": "No.",
+  "context": "You asked the user to confirm: red, blue.",
+  "intent": "deny",
+  "stops": [],
+  "got": {
+   "intent": "none",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": false,
+  "error": null,
+  "time_s": 0.7
+ },
+ {
+  "text": "Nope, that's wrong.",
+  "context": "You asked the user to confirm: red, blue.",
+  "intent": "deny",
+  "stops": [],
+  "got": {
+   "intent": "none",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": false,
+  "error": null,
+  "time_s": 0.704
+ },
+ {
+  "text": "Cancel.",
+  "context": "You asked the user to confirm: red, blue.",
+  "intent": "deny",
+  "stops": [],
+  "got": {
+   "intent": "cancel_order",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": false,
+  "error": null,
+  "time_s": 0.746
+ },
+ {
+  "text": "Where are you right now?",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "status",
+  "stops": [],
+  "got": {
+   "intent": "status",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 0.758
+ },
+ {
+  "text": "How many houses do you have left?",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "status",
+  "stops": [],
+  "got": {
+   "intent": "status",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 0.715
+ },
+ {
+  "text": "What are you doing?",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "status",
+  "stops": [],
+  "got": {
+   "intent": "status",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 0.681
+ },
+ {
+  "text": "Did you finish the homework for tomorrow?",
+  "context": "",
+  "intent": "none",
+  "stops": [],
+  "got": {
+   "intent": "none",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 0.729
+ },
+ {
+  "text": "Thank you.",
+  "context": "",
+  "intent": "none",
+  "stops": [],
+  "got": {
+   "intent": "none",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 0.745
+ },
+ {
+  "text": "I think the red team is going to win this weekend.",
+  "context": "",
+  "intent": "none",
+  "stops": [],
+  "got": {
+   "intent": "none",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 0.734
+ },
+ {
+  "text": "Can you pass me the screwdriver?",
+  "context": "",
+  "intent": "none",
+  "stops": [],
+  "got": {
+   "intent": "none",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 0.778
+ },
+ {
+  "text": "Hmm.",
+  "context": "",
+  "intent": "none",
+  "stops": [],
+  "got": {
+   "intent": "none",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 0.688
+ },
+ {
+  "text": "The lab closes at six today.",
+  "context": "Current order: red, blue 3, green. Next house: blue 3.",
+  "intent": "none",
+  "stops": [],
+  "got": {
+   "intent": "none",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 0.914
+ },
+ {
+  "text": "My favorite color is blue.",
+  "context": "",
+  "intent": "none",
+  "stops": [],
+  "got": {
+   "intent": "none",
+   "stops": [],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": true,
+  "error": null,
+  "time_s": 0.94
+ },
+ {
+  "text": "",
+  "context": "",
+  "intent": "none",
+  "stops": [],
+  "got": {
+   "intent": "none",
+   "stops": [],
+   "position": -1
+  },
+  "source": "rules",
+  "ok": true,
+  "error": null,
+  "time_s": 0.0
+ },
+ {
+  "text": "Go to the pink house.",
+  "context": "",
+  "intent": "none",
+  "stops": [],
+  "got": {
+   "intent": "new_order",
+   "stops": [
+    {
+     "color": "purple",
+     "number": -1
+    }
+   ],
+   "position": -1
+  },
+  "source": "llm",
+  "ok": false,
+  "error": null,
+  "time_s": 1.282
+ }
+]

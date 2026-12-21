@@ -1,0 +1,25 @@
+{
+  "device": "cuda",
+  "fp16": true,
+  "audio_s": 11.0,
+  "models": {
+    "small.en": {
+      "load_s": 32.07507843700023,
+      "encoder": {
+        "mean_ms": 189.42583759999252,
+        "median_ms": 189.49672500002634,
+        "min_ms": 189.16011799956323,
+        "max_ms": 189.55775300037203
+      },
+      "transcribe": {
+        "mean_ms": 1780.1883801997974,
+        "median_ms": 1760.671572999854,
+        "min_ms": 1699.3014569998195,
+        "max_ms": 1896.2401419994421
+      },
+      "rtf": 0.16006105209089583,
+      "peak_gpu_mem_mib": 610.1796875,
+      "text": "And so my fellow Americans, ask not what your country can do for you, ask what you can do for your country."
+    }
+  }
+}

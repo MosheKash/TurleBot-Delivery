@@ -1,0 +1,64 @@
+# Jetson: speech -> command
+voice_command:
+  ros__parameters:
+    # http (jetson/inference/llm/whisper_server.py on the host GPU), whisper (in-process), faster_whisper,
+    # vosk, or none (text input only)
+    recognizer: http
+    whisper_url: http://127.0.0.1:8090
+    whisper_model: base.en
+    whisper_device: auto
+    vosk_model_path: ''
+
+    # cloud = free cloud APIs in llm_chain order (Gemini, then Groq if Gemini fails, is rate
+    # limited or slower than llm_timeout_s); keys in llm_keys_file (never commit it).
+    # Order from the 2026-11-18 overnight test: Gemini made the fewest mistakes, Groq is faster.
+    # A URL = one OpenAI-style server (llama.cpp: http://127.0.0.1:8080 + llm_model);
+    # none = keyword + rules only.
+    llm_url: cloud
+    llm_chain: gemini:gemini-3.5-flash-lite,groq:openai/gpt-oss-120b
+    llm_keys_file: ~/.config/enee408i/llm_keys.env
+    llm_model: local
+    llm_timeout_s: 3.0           # per LLM, hard limit (also covers DNS lookups)
+    no_llm_say: Sorry, I have no connection. Please repeat.
+    no_llm_say_every_s: 10.0     # say it at most this often
+    # After every LLM fails with a network error, skip the LLM for this long (instant
+    # "offline") instead of waiting 2 x llm_timeout_s on each sentence.
+    llm_offline_cooldown_s: 10.0
+    # A sentence that waited longer than this for the LLM is dropped, not acted on late.
+    # A short "stop" never waits: it is published as soon as Whisper hears it.
+    max_text_age_s: 10.0
+
+    colors: [red, green, blue, purple]   # the arena's houses (yellow/orange dropped 2026-12-01)
+    max_stops: 6
+
+    # Speech detection on /audio (16 kHz S16LE from mic_capture)
+    sample_rate: 16000
+    threshold_db: -40.0          # check /audio_level while talking and while quiet
+    end_silence_s: 0.8
+    max_utterance_s: 8.0
+    min_utterance_s: 0.3
+    # The mic is ignored while /speech/speaking is true (speech_node), plus mute_tail_s after.
+    # mute_s_per_word covers the gap between /speech/say and speech_node starting to talk.
+    mute_s_per_word: 0.35
+    mute_tail_s: 0.4
+
+# Pi: command -> order
+order_manager:
+  ros__parameters:
+    confirm_timeout_s: 20.0
+    max_stops: 6
+
+# Pi: /speech/say -> speaker (espeak-ng | aplay)
+speech:
+  ros__parameters:
+    enabled: true
+    voice: en-us
+    speed_wpm: 165
+    amplitude: 180               # 0-200 (raised from 135 on 2026-12-01: too quiet in the lab)
+    # USB speaker (Jieli UACDemoV1.0, 48 kHz stereo only; plughw converts). default = 3.5 mm jack
+    device: plughw:CARD=UACDemoV10,DEV=0
+    max_queue: 5
+    # Speaker's own volume (amixer PCM), set before each sentence. At 99% (its power-on
+    # value) the speaker resets on USB mid-sentence (not enough USB power); 70% and 50% worked.
+    # 2026-12-01 on the USB hub: 80%/amp 170 and 85%/amp 185 fine, 90%/amp 200 dropped off USB.
+    mixer_percent: 80

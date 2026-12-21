@@ -1,0 +1,55 @@
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+/home/admin/ENEE408I/venv/lib/python3.8/site-packages/torch/_utils.py:783: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+device=cuda fp16=True torch=2.1.0a0+41361538.nv23.06
+audio: assets/jfk.flac (11.00 s)
+
+=== whisper medium.en ===
+load: 81.37 s
+Traceback (most recent call last):
+  File "bench_whisper.py", line 124, in <module>
+    main()
+  File "bench_whisper.py", line 93, in main
+    enc_times, _ = timeit(encode, args.warmup, args.runs)
+  File "bench_whisper.py", line 24, in timeit
+    fn()
+  File "bench_whisper.py", line 91, in encode
+    return model.encoder(mel)
+  File "/home/admin/ENEE408I/venv/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/admin/ENEE408I/venv/lib/python3.8/site-packages/whisper/model.py", line 201, in forward
+    x = block(x)
+  File "/home/admin/ENEE408I/venv/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/admin/ENEE408I/venv/lib/python3.8/site-packages/whisper/model.py", line 167, in forward
+    x = x + self.attn(self.attn_ln(x), mask=mask, kv_cache=kv_cache)[0]
+  File "/home/admin/ENEE408I/venv/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/admin/ENEE408I/venv/lib/python3.8/site-packages/whisper/model.py", line 111, in forward
+    wv, qk = self.qkv_attention(q, k, v, mask)
+  File "/home/admin/ENEE408I/venv/lib/python3.8/site-packages/whisper/model.py", line 124, in qkv_attention
+    a = scaled_dot_product_attention(
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 70.00 MiB (GPU 0; 6.67 GiB total capacity; 1.46 GiB already allocated; 544.76 MiB free; 1.47 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF

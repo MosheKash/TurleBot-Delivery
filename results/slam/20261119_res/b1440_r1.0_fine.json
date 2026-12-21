@@ -1,0 +1,18 @@
+{
+  "label": "b1440_r1.0_fine",
+  "duration_s": 40.0,
+  "scan_hz": 8.25,
+  "processed_scans": 0,
+  "processed_hz": 0.0,
+  "processed_frac_of_scans": 0.0,
+  "scan_to_pose_ms_median": NaN,
+  "scan_to_pose_ms_p95": NaN,
+  "scan_to_pose_ms_max": NaN,
+  "map_updates": 0,
+  "map_period_s_mean": NaN,
+  "map_period_s_max": NaN,
+  "map_size_last": null,
+  "slam_cpu_pct": NaN,
+  "slam_rss_mb_last": NaN,
+  "load1": 1.89
+}

@@ -1,0 +1,25 @@
+{
+  "device": "cuda",
+  "fp16": true,
+  "audio_s": 3.0,
+  "models": {
+    "small.en": {
+      "load_s": 32.00288167399958,
+      "encoder": {
+        "mean_ms": 189.9405228001342,
+        "median_ms": 189.48626899964438,
+        "min_ms": 189.34420200002933,
+        "max_ms": 191.46386700049334
+      },
+      "transcribe": {
+        "mean_ms": 865.7883451998714,
+        "median_ms": 864.1533319996597,
+        "min_ms": 856.9147660000453,
+        "max_ms": 873.7158839994663
+      },
+      "rtf": 0.28805111066655326,
+      "peak_gpu_mem_mib": 610.1796875,
+      "text": "And so, my fellow Americans,"
+    }
+  }
+}

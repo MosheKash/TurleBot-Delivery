@@ -1,0 +1,8 @@
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+0.10.700.419 E ggml_backend_cuda_buffer_type_alloc_buffer: allocating 2176.69 MiB on device 0: cudaMalloc failed: out of memory
+0.10.700.481 E ggml_backend_buft_alloc_buffer_n_default: failed to allocate CUDA0 buffer of size 2282420224
+0.11.031.461 E llama_model_load: error loading model: unable to allocate CUDA0 buffer
+0.11.033.861 E srv  server_run_i: exiting due to model loading error

@@ -1,0 +1,12 @@
+[INFO] [1796326991.989601707] [slam_toolbox]: Node using stack size 40000000
+[INFO] [1796326992.215910607] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[INFO] [1796326992.216892475] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1796326999.199287535] [rosbag2_storage]: Opened database '/root/ros2_ws/bags/drive1/drive1_0.db3' for READ_ONLY.
+[INFO] [1796326999.199493464] [rosbag2_player]: Set rate to 1
+[INFO] [1796326999.225885171] [rosbag2_storage]: Opened database '/root/ros2_ws/bags/drive1/drive1_0.db3' for READ_ONLY.
+[WARN] [1796326999.897423714] [scan_normalizer]: no /odom covering the scan; publishing it without deskew
+Info: clipped range threshold to be within minimum and maximum range!
+Registering sensor: [Custom Described Lidar]
+[INFO] [1796327001.622954198] [slam_toolbox]: Message Filter dropping message: frame 'base_scan' at time 1796167427.059 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+saved 3256
+1203_A_2 done

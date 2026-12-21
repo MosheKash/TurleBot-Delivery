@@ -1,0 +1,94 @@
+# Pi: USB camera -> /camera/image/compressed
+camera:
+  ros__parameters:
+    device: /dev/video0          # Logitech C210: YUYV, 640x480 max
+    width: 640
+    height: 480
+    rate_hz: 5.0
+    jpeg_quality: 70
+    frame_id: camera_link
+    # Stop auto exposure after lock_after_s so colors stay put (0 = keep the value auto chose).
+    # White balance: the C210 cannot report what auto chose, so it is locked only when set
+    # here (0 = stay on auto). Pick a value in the lab, e.g. with a white sheet in view.
+    lock_colors: true
+    lock_after_s: 3.0
+    white_balance: 0             # Kelvin (2800-9000)
+    exposure: 0                  # 100 us units (1-10000)
+    gain: -1                     # 0-255, -1 = leave alone
+
+# House detector (HSV): house_detector_node and house_vision/tools/run_offline.py both read this.
+house_detector:
+  ros__parameters:
+    image_topic: /camera/image/compressed
+    frame_id: base_link          # frame of HouseDetection.position
+    debug_image: true            # /vision/debug/compressed, only while subscribed
+
+    # Add a color: add its name here and a block below (OpenCV hue 0-179, pairs lo, hi).
+    # Arena houses since 2026-11-17: red, green, blue, purple (no yellow: its hue 15-35 matched
+    # the cardboard walls, 2304 false alarms in 2383 synthetic frames).
+    colors: [red, green, blue, purple]
+    # Ranges tuned 2026-11-18 on 2383 rendered arena frames (jetson/inference/bench2/hsv_tune.py):
+    # 1937/2336 houses found, 3 wrong, 8 false.
+    # Those were rendered frames; the lab notes below correct them on real C210 frames.
+    # Low S/V floors because this camera sees blue and purple as dark. Blue and purple share
+    # hues 125-130 (check a purple house in warm light). s_min 80 keeps the dark lab table out
+    # (V about 55 but S under 80). Before 2026-11-18 (lab blocks, 11-12): red [0, 8, 170, 179]
+    # s100 v90; green [40, 85] s80 v90; blue [95, 130] s150 v45; yellow [15, 35] s100 v90.
+    # Lab 2026-11-19 (real houses, C210, lab light, auto white balance): the houses are DARK
+    # (V under 80); cardboard walls are V 85-145 and, when white balance drifts warm, hue 6-18
+    # S 70-120, i.e. inside red's hue/S. v_max separates them. Tile floor: hue ~84, S 30-56, V 100+.
+    #   red house   H -6..14  S 100-220  V 38-78
+    #   green house H 39..80  S 50-160   V 36-64
+    #   purple house H 133..3 (median 164, maroon-purple)  S 15-121 (median 75)  V 31-59
+    # Red and purple share hues 170-5 on this camera: saturation separates them (red S >= 110,
+    # purple S <= 105). Blue/purple split at hue 125.
+    red:    {hue: [0, 15, 170, 179], s_min: 110, v_min: 30, v_max: 95}
+    #   blue house  H 66..114 (median 94, teal-blue)  S 15-143 (median 80)  V 26-80 (median 35)
+    # green/blue split at hue 77 (green p95 74, blue median 94).
+    green:  {hue: [42, 76], s_min: 55, v_min: 25, v_max: 100}   # cardboard reaches hue 38
+    blue:   {hue: [77, 124], s_min: 40, v_min: 20, v_max: 90}
+    purple: {hue: [125, 179, 0, 4], s_min: 35, s_max: 105, v_min: 20, v_max: 80}
+
+    process_width: 320           # shrink frames to this width first
+    min_area_frac: 0.003         # smallest blob, share of the image
+    min_fill: 0.5                # solid box, not tape or an outline
+    aspect_min: 0.25             # box width / height
+    aspect_max: 4.0
+    # Bottom of a house must be below this row (share of image height).
+    # 0.5 = level camera (12 cm high, pointing straight). Change with the tilt; 0 = off.
+    # 0.45 was best in the 2026-11-18 synthetic test (camera tilt -3 to +8 deg).
+    # Lab 2026-11-19: 0.50, because red shelf bins outside the arena ended at row 228 (0.475).
+    horizon_frac: 0.50
+
+    # Distance to each house (house_vision/fusion.py): camera direction + LiDAR range.
+    # LiDAR topic: raw /scan. slam_tools/scan_normalizer also publishes a corrected /scan_fixed (docs/slam.md).
+    scan_topic: /scan
+    max_scan_age_s: 0.5
+    # Camera placement in base_link (m, deg). TEMPORARY (2026-11-12, no mount yet):
+    # 12 cm ahead of the wheel axle, 4 cm right of center, 1-2 cm lower than the planned
+    # 12 cm, straight and level. Update when the mount is built.
+    hfov_deg: 50.0               # horizontal field of view; NOT measured yet (C210 unknown)
+    camera_x: 0.12
+    camera_y: -0.04              # right is negative
+    camera_z: 0.105
+    camera_yaw_deg: 0.0          # left positive
+    camera_tilt_deg: 0.0         # down positive
+    # LiDAR (base_scan) in base_link, from the TurtleBot3 URDF (only x/y/yaw matter here; the
+    # real scan plane is about 25 cm up with the Jetson level, so houses must be taller).
+    # Raw /scan from the LDS-02 (ld08_driver) has 0 deg pointing BACKWARD: a folder straight
+    # ahead showed up at 180 deg (2026-11-12). So yaw 180 for /scan; use 0 for /scan_fixed
+    # (scan_normalizer already turns it around).
+    lidar_x: -0.032
+    lidar_y: 0.0
+    lidar_yaw_deg: 180.0
+    fusion_range_min: 0.12       # LiDAR readings outside this are ignored
+    fusion_range_max: 3.5
+    fusion_edge_inset: 0.15      # ignore this share of the box width at each side
+    fusion_cluster_gap: 0.05     # m between points of one object
+    fusion_min_points: 2
+    # Drop LiDAR groups far from the camera-only distance. OFF until the camera mount is
+    # measured: with a wrong camera height/tilt it threw away good LiDAR points (2026-11-18
+    # synthetic test: p90 range error 3.1 cm on, 1.9 cm off). Turn on again after measuring.
+    fusion_ground_check: false
+    fusion_ground_tolerance: 0.4
+    fusion_ground_tolerance_min: 0.15

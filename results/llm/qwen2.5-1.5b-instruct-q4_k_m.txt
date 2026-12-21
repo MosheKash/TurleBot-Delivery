@@ -1,0 +1,49 @@
+FAIL [llm] 'Go to red, no wait, blue.'
+     want new_order [{'color': 'blue', 'number': -1}]
+     got  new_order red blue 
+FAIL [llm] 'There is one more package, for green number 6.'
+     want add_stops [{'color': 'green', 'number': 6}]
+     got  new_order green6 
+FAIL [llm] 'Never mind about blue three, they are not home.'
+     want remove_stop [{'color': 'blue', 'number': 3}]
+     got  none  
+FAIL [llm] 'Whoa whoa whoa, hold up.'
+     want stop []
+     got  none  
+FAIL [llm] 'Okay, keep going.'
+     want resume []
+     got  none  
+FAIL [llm] 'You can continue now.'
+     want resume []
+     got  none  
+FAIL [llm] 'Go ahead and carry on with the route.'
+     want resume []
+     got  none  
+FAIL [llm] "Yeah, that's right."
+     want confirm []
+     got  none  
+FAIL [llm] 'Sounds good, go for it.'
+     want confirm []
+     got  none  
+FAIL [llm] "Nope, that's wrong."
+     want deny []
+     got  none  
+FAIL [llm] 'Go to the pink house.'
+     want none []
+     got  new_order purple 
+
+47/58 passed (81%)  model=qwen2.5-1.5b-instruct-q4_k_m rules=True
+  add_stops     3/4
+  cancel_order  3/3
+  confirm       2/4
+  deny          2/3
+  new_order     17/18
+  none          8/9
+  remove_stop   3/4
+  resume        0/3
+  return_home   3/3
+  status        3/3
+  stop          3/4
+  time [keyword] n= 2 mean=0.00s p90=0.00s max=0.00s
+  time [llm    ] n=47 mean=1.13s p90=1.44s max=1.90s
+  time [rules  ] n= 9 mean=0.00s p90=0.00s max=0.00s

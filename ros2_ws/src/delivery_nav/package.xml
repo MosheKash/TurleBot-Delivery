@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>delivery_nav</name>
+  <version>0.1.0</version>
+  <description>Carries out delivery orders: map the arena, then drive to each house.</description>
+  <maintainer email="noreply@example.com">ENEE408I Group 2</maintainer>
+  <license>MIT</license>
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>delivery_interfaces</depend>
+  <exec_depend>arena_nav</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <test_depend>python3-pytest</test_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>

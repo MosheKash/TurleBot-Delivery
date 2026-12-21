@@ -1,0 +1,100 @@
+{
+ "groq_bad_key": [
+  {
+   "text": "Skip the green house.",
+   "intent": "remove_stop",
+   "answered_by": "gemini:gemini-3.5-flash-lite",
+   "total_s": 0.962,
+   "errors": [
+    "groq:bad-key: HTTP 401 from groq:bad-key: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
+   ],
+   "error": null
+  },
+  {
+   "text": "Okay, keep going.",
+   "intent": "resume",
+   "answered_by": "gemini:gemini-3.5-flash-lite",
+   "total_s": 0.861,
+   "errors": [
+    "groq:bad-key: HTTP 401 from groq:bad-key: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
+   ],
+   "error": null
+  },
+  {
+   "text": "Before you go to blue, swing by purple.",
+   "intent": "add_stops",
+   "answered_by": "gemini:gemini-3.5-flash-lite",
+   "total_s": 1.256,
+   "errors": [
+    "groq:bad-key: HTTP 401 from groq:bad-key: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
+   ],
+   "error": null
+  },
+  {
+   "text": "Head back to the start, we are done for today.",
+   "intent": "return_home",
+   "answered_by": "gemini:gemini-3.5-flash-lite",
+   "total_s": 0.955,
+   "errors": [
+    "groq:bad-key: HTTP 401 from groq:bad-key: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
+   ],
+   "error": null
+  }
+ ],
+ "groq_unreachable": [
+  {
+   "text": "Skip the green house.",
+   "intent": "remove_stop",
+   "answered_by": "gemini:gemini-3.5-flash-lite",
+   "total_s": 11.265,
+   "errors": [
+    "groq:unreachable: groq:unreachable unreachable: <urlopen error timed out>"
+   ],
+   "error": null
+  },
+  {
+   "text": "Okay, keep going.",
+   "intent": "resume",
+   "answered_by": "gemini:gemini-3.5-flash-lite",
+   "total_s": 10.741,
+   "errors": [
+    "groq:unreachable: groq:unreachable unreachable: <urlopen error timed out>"
+   ],
+   "error": null
+  },
+  {
+   "text": "Before you go to blue, swing by purple.",
+   "intent": "add_stops",
+   "answered_by": "gemini:gemini-3.5-flash-lite",
+   "total_s": 10.949,
+   "errors": [
+    "groq:unreachable: groq:unreachable unreachable: <urlopen error timed out>"
+   ],
+   "error": null
+  }
+ ],
+ "both_down": [
+  {
+   "text": "Skip the green house.",
+   "intent": "none",
+   "answered_by": "",
+   "total_s": 0.716,
+   "errors": [
+    "groq:bad-key: HTTP 401 from groq:bad-key: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
+    "gemini:bad-key: HTTP 400 from gemini:bad-key: [{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Please pass a valid API key\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n]"
+   ],
+   "error": "LLM request failed: all LLMs failed: groq:bad-key: HTTP 401 from groq:bad-key: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n | gemini:bad-key: HTTP 4"
+  },
+  {
+   "text": "Okay, keep going.",
+   "intent": "none",
+   "answered_by": "",
+   "total_s": 0.948,
+   "errors": [
+    "groq:bad-key: HTTP 401 from groq:bad-key: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
+    "gemini:bad-key: HTTP 400 from gemini:bad-key: [{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Please pass a valid API key\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n]"
+   ],
+   "error": "LLM request failed: all LLMs failed: groq:bad-key: HTTP 401 from groq:bad-key: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n | gemini:bad-key: HTTP 4"
+  }
+ ]
+}

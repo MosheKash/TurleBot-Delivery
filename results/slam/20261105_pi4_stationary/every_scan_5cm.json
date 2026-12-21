@@ -1,0 +1,21 @@
+{
+  "label": "every_scan_5cm",
+  "duration_s": 45.0,
+  "scan_hz": 8.98,
+  "processed_scans": 405,
+  "processed_hz": 9.0,
+  "processed_frac_of_scans": 1.002,
+  "scan_to_pose_ms_median": 60.6,
+  "scan_to_pose_ms_p95": 82.1,
+  "scan_to_pose_ms_max": 143.3,
+  "map_updates": 45,
+  "map_period_s_mean": 1.0,
+  "map_period_s_max": 1.01,
+  "map_size_last": [
+    235,
+    244
+  ],
+  "slam_cpu_pct": 66.3,
+  "slam_rss_mb_last": 48.1,
+  "load1": 1.14
+}

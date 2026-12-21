@@ -1,0 +1,7 @@
+image: auto_20261203_223714.pgm
+mode: trinary
+resolution: 0.01
+origin: [-0.321, -1.56, 0]
+negate: 0
+occupied_thresh: 0.65
+free_thresh: 0.25

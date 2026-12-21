@@ -1,0 +1,22 @@
+voice_command:
+  ros__parameters:
+    # vosk (restricted vocabulary, runs on the Pi), whisper (Jetson), or none (text input only)
+    recognizer: vosk
+    vosk_model_path: /root/ros2_ws/models/vosk-model-small-en-us-0.15
+    whisper_model: tiny.en
+    whisper_device: auto
+
+    colors: [red, green, blue, yellow, orange, purple]
+    require_numbers: false       # true for the tier 2 color + number task
+    max_stops: 6
+    confirm_timeout_s: 20.0
+    start_listening: true
+
+    # Speech detection on /audio (16 kHz S16LE from mic_capture)
+    sample_rate: 16000
+    threshold_db: -40.0          # check /audio_level while talking and while quiet
+    end_silence_s: 0.8
+    max_utterance_s: 8.0
+    min_utterance_s: 0.3
+    # Seconds per word to ignore the mic after /speech/say. 0 until the robot has a speaker.
+    mute_s_per_word: 0.0

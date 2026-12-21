@@ -1,0 +1,13 @@
+/home/admin/ENEE408I/venv/lib/python3.8/site-packages/torch/_utils.py:783: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+device=cuda fp16=True torch=2.1.0a0+41361538.nv23.06
+audio: assets/jfk.flac (11.00 s)
+
+=== whisper small.en ===
+load: 32.08 s
+encoder (30 s window): median 189.5 ms
+transcribe: median 1760.7 ms  RTF 0.160  (6.2x real time)
+peak GPU mem: 610 MiB
+text: And so my fellow Americans, ask not what your country can do for you, ask what you can do for your country.
+
+wrote results/whisper_small.en.json

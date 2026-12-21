@@ -1,0 +1,6307 @@
+{
+ "text": [
+  {
+   "case": 0,
+   "ok": true,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": -1
+     },
+     {
+      "color": "blue",
+      "number": -1
+     },
+     {
+      "color": "green",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "rules",
+   "parse_s": 0.001,
+   "error": null
+  },
+  {
+   "case": 1,
+   "ok": true,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": 3
+     },
+     {
+      "color": "yellow",
+      "number": 1
+     }
+    ],
+    "position": -1
+   },
+   "source": "rules",
+   "parse_s": 0.0,
+   "error": null
+  },
+  {
+   "case": 2,
+   "ok": true,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "rules",
+   "parse_s": 0.0,
+   "error": null
+  },
+  {
+   "case": 3,
+   "ok": true,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": -1
+     },
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 3.987,
+   "error": null
+  },
+  {
+   "case": 4,
+   "ok": false,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "green",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 2.808,
+   "error": null
+  },
+  {
+   "case": 5,
+   "ok": true,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "orange",
+      "number": -1
+     },
+     {
+      "color": "yellow",
+      "number": -1
+     },
+     {
+      "color": "red",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 3.196,
+   "error": null
+  },
+  {
+   "case": 6,
+   "ok": true,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "blue",
+      "number": 2
+     },
+     {
+      "color": "red",
+      "number": 5
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 3.555,
+   "error": null
+  },
+  {
+   "case": 7,
+   "ok": true,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "yellow",
+      "number": -1
+     },
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 2.73,
+   "error": null
+  },
+  {
+   "case": 8,
+   "ok": true,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "green",
+      "number": 4
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 2.65,
+   "error": null
+  },
+  {
+   "case": 9,
+   "ok": true,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": 1
+     },
+     {
+      "color": "red",
+      "number": 2
+     },
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "rules",
+   "parse_s": 0.0,
+   "error": null
+  },
+  {
+   "case": 10,
+   "ok": true,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "green",
+      "number": -1
+     },
+     {
+      "color": "orange",
+      "number": -1
+     },
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 3.22,
+   "error": null
+  },
+  {
+   "case": 11,
+   "ok": true,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "blue",
+      "number": 7
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 2.648,
+   "error": null
+  },
+  {
+   "case": 12,
+   "ok": true,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "yellow",
+      "number": -1
+     },
+     {
+      "color": "green",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 2.724,
+   "error": null
+  },
+  {
+   "case": 13,
+   "ok": true,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": -1
+     },
+     {
+      "color": "green",
+      "number": -1
+     },
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 3.181,
+   "error": null
+  },
+  {
+   "case": 14,
+   "ok": true,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 2.275,
+   "error": null
+  },
+  {
+   "case": 15,
+   "ok": false,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "green",
+      "number": -1
+     },
+     {
+      "color": "orange",
+      "number": -1
+     }
+    ],
+    "position": 0
+   },
+   "source": "llm",
+   "parse_s": 2.791,
+   "error": null
+  },
+  {
+   "case": 16,
+   "ok": true,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": 4
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 2.636,
+   "error": null
+  },
+  {
+   "case": 17,
+   "ok": true,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "blue",
+      "number": -1
+     },
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 2.692,
+   "error": null
+  },
+  {
+   "case": 18,
+   "ok": true,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "yellow",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 6.965,
+   "error": null
+  },
+  {
+   "case": 19,
+   "ok": true,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "orange",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 2.274,
+   "error": null
+  },
+  {
+   "case": 20,
+   "ok": true,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": 0
+   },
+   "source": "llm",
+   "parse_s": 2.325,
+   "error": null
+  },
+  {
+   "case": 21,
+   "ok": true,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "green",
+      "number": 6
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 2.701,
+   "error": null
+  },
+  {
+   "case": 22,
+   "ok": true,
+   "got": {
+    "intent": "remove_stop",
+    "stops": [
+     {
+      "color": "green",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 2.193,
+   "error": null
+  },
+  {
+   "case": 23,
+   "ok": true,
+   "got": {
+    "intent": "remove_stop",
+    "stops": [
+     {
+      "color": "blue",
+      "number": 3
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 2.623,
+   "error": null
+  },
+  {
+   "case": 24,
+   "ok": true,
+   "got": {
+    "intent": "remove_stop",
+    "stops": [
+     {
+      "color": "red",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 2.197,
+   "error": null
+  },
+  {
+   "case": 25,
+   "ok": true,
+   "got": {
+    "intent": "remove_stop",
+    "stops": [
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 2.242,
+   "error": null
+  },
+  {
+   "case": 26,
+   "ok": true,
+   "got": {
+    "intent": "cancel_order",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 1.742,
+   "error": null
+  },
+  {
+   "case": 27,
+   "ok": true,
+   "got": {
+    "intent": "cancel_order",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 1.793,
+   "error": null
+  },
+  {
+   "case": 28,
+   "ok": true,
+   "got": {
+    "intent": "cancel_order",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 1.744,
+   "error": null
+  },
+  {
+   "case": 29,
+   "ok": true,
+   "got": {
+    "intent": "stop",
+    "stops": [],
+    "position": -1
+   },
+   "source": "keyword",
+   "parse_s": 0.0,
+   "error": null
+  },
+  {
+   "case": 30,
+   "ok": true,
+   "got": {
+    "intent": "stop",
+    "stops": [],
+    "position": -1
+   },
+   "source": "keyword",
+   "parse_s": 0.0,
+   "error": null
+  },
+  {
+   "case": 31,
+   "ok": true,
+   "got": {
+    "intent": "stop",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 1.727,
+   "error": null
+  },
+  {
+   "case": 32,
+   "ok": true,
+   "got": {
+    "intent": "stop",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 1.728,
+   "error": null
+  },
+  {
+   "case": 33,
+   "ok": true,
+   "got": {
+    "intent": "resume",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 1.678,
+   "error": null
+  },
+  {
+   "case": 34,
+   "ok": true,
+   "got": {
+    "intent": "resume",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 1.67,
+   "error": null
+  },
+  {
+   "case": 35,
+   "ok": true,
+   "got": {
+    "intent": "resume",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 1.723,
+   "error": null
+  },
+  {
+   "case": 36,
+   "ok": true,
+   "got": {
+    "intent": "return_home",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 1.751,
+   "error": null
+  },
+  {
+   "case": 37,
+   "ok": true,
+   "got": {
+    "intent": "return_home",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 1.746,
+   "error": null
+  },
+  {
+   "case": 38,
+   "ok": true,
+   "got": {
+    "intent": "return_home",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 1.8,
+   "error": null
+  },
+  {
+   "case": 39,
+   "ok": true,
+   "got": {
+    "intent": "confirm",
+    "stops": [],
+    "position": -1
+   },
+   "source": "rules",
+   "parse_s": 0.0,
+   "error": null
+  },
+  {
+   "case": 40,
+   "ok": true,
+   "got": {
+    "intent": "confirm",
+    "stops": [],
+    "position": -1
+   },
+   "source": "rules",
+   "parse_s": 0.0,
+   "error": null
+  },
+  {
+   "case": 41,
+   "ok": true,
+   "got": {
+    "intent": "confirm",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 6.143,
+   "error": null
+  },
+  {
+   "case": 42,
+   "ok": true,
+   "got": {
+    "intent": "confirm",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 1.692,
+   "error": null
+  },
+  {
+   "case": 43,
+   "ok": true,
+   "got": {
+    "intent": "deny",
+    "stops": [],
+    "position": -1
+   },
+   "source": "rules",
+   "parse_s": 0.0,
+   "error": null
+  },
+  {
+   "case": 44,
+   "ok": true,
+   "got": {
+    "intent": "deny",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 1.687,
+   "error": null
+  },
+  {
+   "case": 45,
+   "ok": true,
+   "got": {
+    "intent": "deny",
+    "stops": [],
+    "position": -1
+   },
+   "source": "rules",
+   "parse_s": 0.0,
+   "error": null
+  },
+  {
+   "case": 46,
+   "ok": true,
+   "got": {
+    "intent": "status",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 2.138,
+   "error": null
+  },
+  {
+   "case": 47,
+   "ok": true,
+   "got": {
+    "intent": "status",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 1.679,
+   "error": null
+  },
+  {
+   "case": 48,
+   "ok": true,
+   "got": {
+    "intent": "status",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 1.666,
+   "error": null
+  },
+  {
+   "case": 49,
+   "ok": true,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 1.771,
+   "error": null
+  },
+  {
+   "case": 50,
+   "ok": true,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 1.655,
+   "error": null
+  },
+  {
+   "case": 51,
+   "ok": true,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 1.71,
+   "error": null
+  },
+  {
+   "case": 52,
+   "ok": true,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 1.664,
+   "error": null
+  },
+  {
+   "case": 53,
+   "ok": true,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 1.64,
+   "error": null
+  },
+  {
+   "case": 54,
+   "ok": true,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 1.934,
+   "error": null
+  },
+  {
+   "case": 55,
+   "ok": true,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 1.733,
+   "error": null
+  },
+  {
+   "case": 56,
+   "ok": true,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "rules",
+   "parse_s": 0.0,
+   "error": null
+  },
+  {
+   "case": 57,
+   "ok": true,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "parse_s": 1.626,
+   "error": null
+  }
+ ],
+ "audio": [
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 0,
+   "ok": true,
+   "transcript": "red, blue, green.",
+   "ref": "Red, blue, green.",
+   "wer_err": 0,
+   "wer_n": 3,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": -1
+     },
+     {
+      "color": "blue",
+      "number": -1
+     },
+     {
+      "color": "green",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 2.77,
+   "asr_s": 1.146,
+   "parse_s": 0.0,
+   "total_s": 1.147
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 0,
+   "ok": true,
+   "transcript": "red, blue, green.",
+   "ref": "Red, blue, green.",
+   "wer_err": 0,
+   "wer_n": 3,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": -1
+     },
+     {
+      "color": "blue",
+      "number": -1
+     },
+     {
+      "color": "green",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 2.7,
+   "asr_s": 0.216,
+   "parse_s": 0.0,
+   "total_s": 0.216
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 1,
+   "ok": true,
+   "transcript": "Red 3, then yellow 1.",
+   "ref": "Red three, then yellow one.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": 3
+     },
+     {
+      "color": "yellow",
+      "number": 1
+     }
+    ],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 2.77,
+   "asr_s": 0.22,
+   "parse_s": 0.0,
+   "total_s": 0.22
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 1,
+   "ok": true,
+   "transcript": "Red 3, then yellow 1.",
+   "ref": "Red three, then yellow one.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": 3
+     },
+     {
+      "color": "yellow",
+      "number": 1
+     }
+    ],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 2.72,
+   "asr_s": 0.218,
+   "parse_s": 0.0,
+   "total_s": 0.219
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 2,
+   "ok": true,
+   "transcript": "Go to the purple house.",
+   "ref": "Go to the purple house.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 2.12,
+   "asr_s": 0.202,
+   "parse_s": 0.0,
+   "total_s": 0.203
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 2,
+   "ok": true,
+   "transcript": "Go to the purple house.",
+   "ref": "Go to the purple house.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 2.06,
+   "asr_s": 0.197,
+   "parse_s": 0.0,
+   "total_s": 0.197
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 3,
+   "ok": true,
+   "transcript": "Um, okay, so I need you to go to the Red House first, and then the Blue One.",
+   "ref": "Um, okay, so I need you to go to the red house first, and then the blue one.",
+   "wer_err": 0,
+   "wer_n": 18,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": -1
+     },
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 6.08,
+   "asr_s": 0.352,
+   "parse_s": 2.71,
+   "total_s": 3.062
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 3,
+   "ok": true,
+   "transcript": "Um, okay, so I need you to go to the Red House first, and then the blue one.",
+   "ref": "Um, okay, so I need you to go to the red house first, and then the blue one.",
+   "wer_err": 0,
+   "wer_n": 18,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": -1
+     },
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 5.99,
+   "asr_s": 0.335,
+   "parse_s": 2.704,
+   "total_s": 3.04
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 4,
+   "ok": false,
+   "transcript": "Can you deliver this package to the greenhouse, please?",
+   "ref": "Can you deliver this package to the green house, please?",
+   "wer_err": 2,
+   "wer_n": 10,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 4.09,
+   "asr_s": 0.24,
+   "parse_s": 1.674,
+   "total_s": 1.914
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 4,
+   "ok": false,
+   "transcript": "Can you deliver this package to the greenhouse, please?",
+   "ref": "Can you deliver this package to the green house, please?",
+   "wer_err": 2,
+   "wer_n": 10,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 4.08,
+   "asr_s": 0.237,
+   "parse_s": 1.462,
+   "total_s": 1.699
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 5,
+   "ok": true,
+   "transcript": "Alright buddy, start with orange, then hit yellow, and finish at red.",
+   "ref": "Alright buddy, start with orange, then hit yellow, and finish at red.",
+   "wer_err": 0,
+   "wer_n": 12,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "orange",
+      "number": -1
+     },
+     {
+      "color": "yellow",
+      "number": -1
+     },
+     {
+      "color": "red",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 5.62,
+   "asr_s": 0.277,
+   "parse_s": 3.11,
+   "total_s": 3.387
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 5,
+   "ok": true,
+   "transcript": "Alright buddy, start with orange, then hit yellow, and finish at red.",
+   "ref": "Alright buddy, start with orange, then hit yellow, and finish at red.",
+   "wer_err": 0,
+   "wer_n": 12,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "orange",
+      "number": -1
+     },
+     {
+      "color": "yellow",
+      "number": -1
+     },
+     {
+      "color": "red",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 5.65,
+   "asr_s": 0.275,
+   "parse_s": 2.884,
+   "total_s": 3.159
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 6,
+   "ok": true,
+   "transcript": "First stop is blue number 2, second stop is red number 5.",
+   "ref": "First stop is blue number two, second stop is red number five.",
+   "wer_err": 0,
+   "wer_n": 12,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "blue",
+      "number": 2
+     },
+     {
+      "color": "red",
+      "number": 5
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 4.92,
+   "asr_s": 0.264,
+   "parse_s": 3.474,
+   "total_s": 3.738
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 6,
+   "ok": true,
+   "transcript": "First stop is blue number two. Second stop is red number five.",
+   "ref": "First stop is blue number two, second stop is red number five.",
+   "wer_err": 0,
+   "wer_n": 12,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "blue",
+      "number": 2
+     },
+     {
+      "color": "red",
+      "number": 5
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 4.88,
+   "asr_s": 0.256,
+   "parse_s": 3.476,
+   "total_s": 3.731
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 7,
+   "ok": true,
+   "transcript": "I have packages for the Yellow House and the Purple House.",
+   "ref": "I have packages for the yellow house and the purple house.",
+   "wer_err": 0,
+   "wer_n": 11,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "yellow",
+      "number": -1
+     },
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.65,
+   "asr_s": 0.305,
+   "parse_s": 2.645,
+   "total_s": 2.95
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 7,
+   "ok": true,
+   "transcript": "I have packages for the yellow house and the purple house.",
+   "ref": "I have packages for the yellow house and the purple house.",
+   "wer_err": 0,
+   "wer_n": 11,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "yellow",
+      "number": -1
+     },
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.63,
+   "asr_s": 0.254,
+   "parse_s": 2.645,
+   "total_s": 2.899
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 8,
+   "ok": true,
+   "transcript": "Take it to house number four, the green one.",
+   "ref": "Take it to house number 4, the green one.",
+   "wer_err": 0,
+   "wer_n": 9,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "green",
+      "number": 4
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.58,
+   "asr_s": 0.24,
+   "parse_s": 2.572,
+   "total_s": 2.812
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 8,
+   "ok": true,
+   "transcript": "Take it to house number 4, the green one.",
+   "ref": "Take it to house number 4, the green one.",
+   "wer_err": 0,
+   "wer_n": 9,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "green",
+      "number": 4
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.46,
+   "asr_s": 0.24,
+   "parse_s": 2.565,
+   "total_s": 2.805
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 9,
+   "ok": true,
+   "transcript": "Deliver to red one, red two, and then blue.",
+   "ref": "Deliver to red 1, red 2, and then blue.",
+   "wer_err": 0,
+   "wer_n": 9,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": 1
+     },
+     {
+      "color": "red",
+      "number": 2
+     },
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 3.4,
+   "asr_s": 0.241,
+   "parse_s": 0.0,
+   "total_s": 0.241
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 9,
+   "ok": true,
+   "transcript": "Deliver to red 1, red 2, and then blue.",
+   "ref": "Deliver to red 1, red 2, and then blue.",
+   "wer_err": 0,
+   "wer_n": 9,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": 1
+     },
+     {
+      "color": "red",
+      "number": 2
+     },
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 3.32,
+   "asr_s": 0.238,
+   "parse_s": 0.0,
+   "total_s": 0.238
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 10,
+   "ok": true,
+   "transcript": "So, uh, the root today is green, then orange, then blue, okay.",
+   "ref": "So, uh, the route today is green, then orange, then blue, okay?",
+   "wer_err": 1,
+   "wer_n": 12,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "green",
+      "number": -1
+     },
+     {
+      "color": "orange",
+      "number": -1
+     },
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 6.25,
+   "asr_s": 0.298,
+   "parse_s": 3.146,
+   "total_s": 3.444
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 10,
+   "ok": true,
+   "transcript": "So, uh, the root today is green, then orange, then blue, okay?",
+   "ref": "So, uh, the route today is green, then orange, then blue, okay?",
+   "wer_err": 1,
+   "wer_n": 12,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "green",
+      "number": -1
+     },
+     {
+      "color": "orange",
+      "number": -1
+     },
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 6.34,
+   "asr_s": 0.302,
+   "parse_s": 3.137,
+   "total_s": 3.44
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 11,
+   "ok": true,
+   "transcript": "Please visit the Blue House with the number 7 on it.",
+   "ref": "Please visit the blue house with the number seven on it.",
+   "wer_err": 0,
+   "wer_n": 11,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "blue",
+      "number": 7
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.54,
+   "asr_s": 0.236,
+   "parse_s": 2.572,
+   "total_s": 2.808
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 11,
+   "ok": true,
+   "transcript": "Please visit the Blue House with the number 7 on it.",
+   "ref": "Please visit the blue house with the number seven on it.",
+   "wer_err": 0,
+   "wer_n": 11,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "blue",
+      "number": 7
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.38,
+   "asr_s": 0.241,
+   "parse_s": 2.356,
+   "total_s": 2.596
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 12,
+   "ok": true,
+   "transcript": "Head over to yellow and after that go to green.",
+   "ref": "Head over to yellow and after that go to green.",
+   "wer_err": 0,
+   "wer_n": 10,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "yellow",
+      "number": -1
+     },
+     {
+      "color": "green",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.37,
+   "asr_s": 0.23,
+   "parse_s": 2.642,
+   "total_s": 2.872
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 12,
+   "ok": true,
+   "transcript": "Head over to yellow and after that go to green.",
+   "ref": "Head over to yellow and after that go to green.",
+   "wer_err": 0,
+   "wer_n": 10,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "yellow",
+      "number": -1
+     },
+     {
+      "color": "green",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.19,
+   "asr_s": 0.226,
+   "parse_s": 2.425,
+   "total_s": 2.651
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 13,
+   "ok": true,
+   "transcript": "OK Robot, your deliveries are red, then green, then purple.",
+   "ref": "Okay robot, your deliveries are red, then green, then purple.",
+   "wer_err": 1,
+   "wer_n": 10,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": -1
+     },
+     {
+      "color": "green",
+      "number": -1
+     },
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 5.5,
+   "asr_s": 0.256,
+   "parse_s": 3.095,
+   "total_s": 3.351
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 13,
+   "ok": true,
+   "transcript": "OK robot, your deliveries are red, then green, then purple.",
+   "ref": "Okay robot, your deliveries are red, then green, then purple.",
+   "wer_err": 1,
+   "wer_n": 10,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": -1
+     },
+     {
+      "color": "green",
+      "number": -1
+     },
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 5.42,
+   "asr_s": 0.269,
+   "parse_s": 3.089,
+   "total_s": 3.357
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 14,
+   "ok": false,
+   "transcript": "Go to red, no weight, blue.",
+   "ref": "Go to red, no wait, blue.",
+   "wer_err": 1,
+   "wer_n": 6,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": -1
+     },
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.23,
+   "asr_s": 0.214,
+   "parse_s": 2.639,
+   "total_s": 2.852
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 14,
+   "ok": true,
+   "transcript": "Go to red, no wait, blue.",
+   "ref": "Go to red, no wait, blue.",
+   "wer_err": 0,
+   "wer_n": 6,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.21,
+   "asr_s": 0.213,
+   "parse_s": 2.186,
+   "total_s": 2.399
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 15,
+   "ok": false,
+   "transcript": "Green then yellow, sorry, I meant green then orange.",
+   "ref": "Green then yellow, sorry, I meant green then orange.",
+   "wer_err": 0,
+   "wer_n": 9,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "green",
+      "number": -1
+     },
+     {
+      "color": "orange",
+      "number": -1
+     }
+    ],
+    "position": 0
+   },
+   "source": "llm",
+   "audio_s": 4.39,
+   "asr_s": 0.238,
+   "parse_s": 2.715,
+   "total_s": 2.954
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 15,
+   "ok": false,
+   "transcript": "Green then yellow, sorry, I meant green then orange.",
+   "ref": "Green then yellow, sorry, I meant green then orange.",
+   "wer_err": 0,
+   "wer_n": 9,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "green",
+      "number": -1
+     },
+     {
+      "color": "orange",
+      "number": -1
+     }
+    ],
+    "position": 0
+   },
+   "source": "llm",
+   "audio_s": 4.46,
+   "asr_s": 0.239,
+   "parse_s": 2.495,
+   "total_s": 2.734
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 16,
+   "ok": true,
+   "transcript": "Red 3, actually make that red 4.",
+   "ref": "Red three, actually make that red four.",
+   "wer_err": 0,
+   "wer_n": 7,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": 4
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.44,
+   "asr_s": 0.213,
+   "parse_s": 2.568,
+   "total_s": 2.781
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 16,
+   "ok": true,
+   "transcript": "Red 3. Actually make that red 4.",
+   "ref": "Red three, actually make that red four.",
+   "wer_err": 0,
+   "wer_n": 7,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": 4
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.35,
+   "asr_s": 0.222,
+   "parse_s": 2.563,
+   "total_s": 2.784
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 17,
+   "ok": true,
+   "transcript": "Start at purple, um, no, start at blue, then purple.",
+   "ref": "Start at purple, um, no, start at blue, then purple.",
+   "wer_err": 0,
+   "wer_n": 10,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "blue",
+      "number": -1
+     },
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 5.59,
+   "asr_s": 0.272,
+   "parse_s": 2.65,
+   "total_s": 2.923
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 17,
+   "ok": true,
+   "transcript": "Start at purple, um, no, start at blue, then purple.",
+   "ref": "Start at purple, um, no, start at blue, then purple.",
+   "wer_err": 0,
+   "wer_n": 10,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "blue",
+      "number": -1
+     },
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 5.47,
+   "asr_s": 0.264,
+   "parse_s": 2.428,
+   "total_s": 2.692
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 18,
+   "ok": true,
+   "transcript": "Also stop by the yellow house at the end.",
+   "ref": "Also stop by the yellow house at the end.",
+   "wer_err": 0,
+   "wer_n": 9,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "yellow",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.15,
+   "asr_s": 0.219,
+   "parse_s": 2.458,
+   "total_s": 2.677
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 18,
+   "ok": true,
+   "transcript": "Also stop by the yellow house at the end.",
+   "ref": "Also stop by the yellow house at the end.",
+   "wer_err": 0,
+   "wer_n": 9,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "yellow",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.07,
+   "asr_s": 0.219,
+   "parse_s": 2.072,
+   "total_s": 2.29
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 19,
+   "ok": true,
+   "transcript": "Add orange to the list.",
+   "ref": "Add orange to the list.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "orange",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.12,
+   "asr_s": 0.19,
+   "parse_s": 2.297,
+   "total_s": 2.486
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 19,
+   "ok": true,
+   "transcript": "Add orange to the list.",
+   "ref": "Add orange to the list.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "orange",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.1,
+   "asr_s": 0.185,
+   "parse_s": 2.07,
+   "total_s": 2.256
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 20,
+   "ok": true,
+   "transcript": "Before you go to blue, swing by purple.",
+   "ref": "Before you go to blue, swing by purple.",
+   "wer_err": 0,
+   "wer_n": 8,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": 0
+   },
+   "source": "llm",
+   "audio_s": 3.44,
+   "asr_s": 0.222,
+   "parse_s": 2.341,
+   "total_s": 2.564
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 20,
+   "ok": true,
+   "transcript": "Before you go to blue, swing by purple.",
+   "ref": "Before you go to blue, swing by purple.",
+   "wer_err": 0,
+   "wer_n": 8,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": 0
+   },
+   "source": "llm",
+   "audio_s": 3.48,
+   "asr_s": 0.224,
+   "parse_s": 2.066,
+   "total_s": 2.29
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 21,
+   "ok": true,
+   "transcript": "There is one more package, for green number 6.",
+   "ref": "There is one more package, for green number 6.",
+   "wer_err": 0,
+   "wer_n": 9,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "green",
+      "number": 6
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.9,
+   "asr_s": 0.231,
+   "parse_s": 2.712,
+   "total_s": 2.943
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 21,
+   "ok": true,
+   "transcript": "There is one more package, for green number 6.",
+   "ref": "There is one more package, for green number 6.",
+   "wer_err": 0,
+   "wer_n": 9,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "green",
+      "number": 6
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.94,
+   "asr_s": 0.231,
+   "parse_s": 2.446,
+   "total_s": 2.676
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 22,
+   "ok": true,
+   "transcript": "Skip the greenhouse.",
+   "ref": "Skip the green house.",
+   "wer_err": 2,
+   "wer_n": 4,
+   "got": {
+    "intent": "remove_stop",
+    "stops": [
+     {
+      "color": "green",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.05,
+   "asr_s": 0.169,
+   "parse_s": 2.214,
+   "total_s": 2.383
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 22,
+   "ok": true,
+   "transcript": "Skip the greenhouse.",
+   "ref": "Skip the green house.",
+   "wer_err": 2,
+   "wer_n": 4,
+   "got": {
+    "intent": "remove_stop",
+    "stops": [
+     {
+      "color": "green",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.05,
+   "asr_s": 0.167,
+   "parse_s": 1.992,
+   "total_s": 2.159
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 23,
+   "ok": true,
+   "transcript": "Never mind about Blue 3, they are not home.",
+   "ref": "Never mind about blue three, they are not home.",
+   "wer_err": 0,
+   "wer_n": 9,
+   "got": {
+    "intent": "remove_stop",
+    "stops": [
+     {
+      "color": "blue",
+      "number": 3
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.6,
+   "asr_s": 0.228,
+   "parse_s": 2.645,
+   "total_s": 2.874
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 23,
+   "ok": true,
+   "transcript": "Never mind about Blue 3. They are not home.",
+   "ref": "Never mind about blue three, they are not home.",
+   "wer_err": 0,
+   "wer_n": 9,
+   "got": {
+    "intent": "remove_stop",
+    "stops": [
+     {
+      "color": "blue",
+      "number": 3
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.71,
+   "asr_s": 0.227,
+   "parse_s": 2.644,
+   "total_s": 2.87
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 24,
+   "ok": true,
+   "transcript": "Take red off the list.",
+   "ref": "Take red off the list.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "remove_stop",
+    "stops": [
+     {
+      "color": "red",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.11,
+   "asr_s": 0.186,
+   "parse_s": 2.206,
+   "total_s": 2.392
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 24,
+   "ok": true,
+   "transcript": "Take red off the list.",
+   "ref": "Take red off the list.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "remove_stop",
+    "stops": [
+     {
+      "color": "red",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.06,
+   "asr_s": 0.185,
+   "parse_s": 1.996,
+   "total_s": 2.18
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 25,
+   "ok": true,
+   "transcript": "Don't go to the blue one anymore.",
+   "ref": "Don't go to the blue one anymore.",
+   "wer_err": 0,
+   "wer_n": 7,
+   "got": {
+    "intent": "remove_stop",
+    "stops": [
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.56,
+   "asr_s": 0.209,
+   "parse_s": 2.27,
+   "total_s": 2.479
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 25,
+   "ok": true,
+   "transcript": "Don't go to the blue one anymore.",
+   "ref": "Don't go to the blue one anymore.",
+   "wer_err": 0,
+   "wer_n": 7,
+   "got": {
+    "intent": "remove_stop",
+    "stops": [
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.55,
+   "asr_s": 0.239,
+   "parse_s": 1.996,
+   "total_s": 2.235
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 26,
+   "ok": true,
+   "transcript": "Cancel the whole order.",
+   "ref": "Cancel the whole order.",
+   "wer_err": 0,
+   "wer_n": 4,
+   "got": {
+    "intent": "cancel_order",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.03,
+   "asr_s": 0.192,
+   "parse_s": 1.752,
+   "total_s": 1.944
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 26,
+   "ok": true,
+   "transcript": "Cancel the whole order.",
+   "ref": "Cancel the whole order.",
+   "wer_err": 0,
+   "wer_n": 4,
+   "got": {
+    "intent": "cancel_order",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.02,
+   "asr_s": 0.194,
+   "parse_s": 1.545,
+   "total_s": 1.738
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 27,
+   "ok": true,
+   "transcript": "The customer cancelled, forget all the deliveries.",
+   "ref": "The customer cancelled, forget all the deliveries.",
+   "wer_err": 0,
+   "wer_n": 7,
+   "got": {
+    "intent": "cancel_order",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.92,
+   "asr_s": 0.235,
+   "parse_s": 1.792,
+   "total_s": 2.027
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 27,
+   "ok": true,
+   "transcript": "The customer cancelled, forget all the deliveries.",
+   "ref": "The customer cancelled, forget all the deliveries.",
+   "wer_err": 0,
+   "wer_n": 7,
+   "got": {
+    "intent": "cancel_order",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.81,
+   "asr_s": 0.233,
+   "parse_s": 1.54,
+   "total_s": 1.773
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 28,
+   "ok": true,
+   "transcript": "Scrap everything.",
+   "ref": "Scrap everything.",
+   "wer_err": 0,
+   "wer_n": 2,
+   "got": {
+    "intent": "cancel_order",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 1.85,
+   "asr_s": 0.179,
+   "parse_s": 1.74,
+   "total_s": 1.919
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 28,
+   "ok": true,
+   "transcript": "Scrap everything.",
+   "ref": "Scrap everything.",
+   "wer_err": 0,
+   "wer_n": 2,
+   "got": {
+    "intent": "cancel_order",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 1.89,
+   "asr_s": 0.167,
+   "parse_s": 1.545,
+   "total_s": 1.712
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 29,
+   "ok": true,
+   "transcript": "Stop.",
+   "ref": "Stop!",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "stop",
+    "stops": [],
+    "position": -1
+   },
+   "source": "keyword",
+   "audio_s": 1.39,
+   "asr_s": 0.151,
+   "parse_s": 0.0,
+   "total_s": 0.151
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 29,
+   "ok": true,
+   "transcript": "Stop.",
+   "ref": "Stop!",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "stop",
+    "stops": [],
+    "position": -1
+   },
+   "source": "keyword",
+   "audio_s": 1.47,
+   "asr_s": 0.149,
+   "parse_s": 0.0,
+   "total_s": 0.149
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 30,
+   "ok": true,
+   "transcript": "halt",
+   "ref": "Halt.",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "stop",
+    "stops": [],
+    "position": -1
+   },
+   "source": "keyword",
+   "audio_s": 1.32,
+   "asr_s": 0.142,
+   "parse_s": 0.0,
+   "total_s": 0.142
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 30,
+   "ok": true,
+   "transcript": "Halt.",
+   "ref": "Halt.",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "stop",
+    "stops": [],
+    "position": -1
+   },
+   "source": "keyword",
+   "audio_s": 1.39,
+   "asr_s": 0.157,
+   "parse_s": 0.0,
+   "total_s": 0.157
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 31,
+   "ok": true,
+   "transcript": "Hold on a second, stop right there.",
+   "ref": "Hold on a second, stop right there.",
+   "wer_err": 0,
+   "wer_n": 7,
+   "got": {
+    "intent": "stop",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.27,
+   "asr_s": 0.209,
+   "parse_s": 1.721,
+   "total_s": 1.93
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 31,
+   "ok": true,
+   "transcript": "Hold on a second. Stop right there.",
+   "ref": "Hold on a second, stop right there.",
+   "wer_err": 0,
+   "wer_n": 7,
+   "got": {
+    "intent": "stop",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.21,
+   "asr_s": 0.208,
+   "parse_s": 1.717,
+   "total_s": 1.925
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 32,
+   "ok": true,
+   "transcript": "Whoa, whoa, whoa, hold up.",
+   "ref": "Whoa whoa whoa, hold up.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "stop",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.58,
+   "asr_s": 0.23,
+   "parse_s": 1.721,
+   "total_s": 1.952
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 32,
+   "ok": true,
+   "transcript": "Whoa, whoa, whoa, hold up.",
+   "ref": "Whoa whoa whoa, hold up.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "stop",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.5,
+   "asr_s": 0.232,
+   "parse_s": 1.473,
+   "total_s": 1.705
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 33,
+   "ok": true,
+   "transcript": "Okay, keep going.",
+   "ref": "Okay, keep going.",
+   "wer_err": 0,
+   "wer_n": 3,
+   "got": {
+    "intent": "resume",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.35,
+   "asr_s": 0.174,
+   "parse_s": 1.666,
+   "total_s": 1.84
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 33,
+   "ok": true,
+   "transcript": "Okay. Keep going.",
+   "ref": "Okay, keep going.",
+   "wer_err": 0,
+   "wer_n": 3,
+   "got": {
+    "intent": "resume",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.35,
+   "asr_s": 0.173,
+   "parse_s": 1.667,
+   "total_s": 1.841
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 34,
+   "ok": true,
+   "transcript": "You can continue now.",
+   "ref": "You can continue now.",
+   "wer_err": 0,
+   "wer_n": 4,
+   "got": {
+    "intent": "resume",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 1.96,
+   "asr_s": 0.175,
+   "parse_s": 1.666,
+   "total_s": 1.841
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 34,
+   "ok": true,
+   "transcript": "You can continue now.",
+   "ref": "You can continue now.",
+   "wer_err": 0,
+   "wer_n": 4,
+   "got": {
+    "intent": "resume",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 1.97,
+   "asr_s": 0.177,
+   "parse_s": 1.468,
+   "total_s": 1.645
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 35,
+   "ok": true,
+   "transcript": "Go ahead and carry on with the route.",
+   "ref": "Go ahead and carry on with the route.",
+   "wer_err": 0,
+   "wer_n": 8,
+   "got": {
+    "intent": "resume",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.69,
+   "asr_s": 0.208,
+   "parse_s": 1.721,
+   "total_s": 1.929
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 35,
+   "ok": true,
+   "transcript": "Go ahead and carry on with the route.",
+   "ref": "Go ahead and carry on with the route.",
+   "wer_err": 0,
+   "wer_n": 8,
+   "got": {
+    "intent": "resume",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.58,
+   "asr_s": 0.214,
+   "parse_s": 1.471,
+   "total_s": 1.685
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 36,
+   "ok": true,
+   "transcript": "Come back home.",
+   "ref": "Come back home.",
+   "wer_err": 0,
+   "wer_n": 3,
+   "got": {
+    "intent": "return_home",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 1.67,
+   "asr_s": 0.17,
+   "parse_s": 1.741,
+   "total_s": 1.911
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 36,
+   "ok": true,
+   "transcript": "Come back home.",
+   "ref": "Come back home.",
+   "wer_err": 0,
+   "wer_n": 3,
+   "got": {
+    "intent": "return_home",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 1.8,
+   "asr_s": 0.166,
+   "parse_s": 1.552,
+   "total_s": 1.718
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 37,
+   "ok": true,
+   "transcript": "All drivers return to base.",
+   "ref": "All drivers return to base.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "return_home",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.48,
+   "asr_s": 0.185,
+   "parse_s": 1.739,
+   "total_s": 1.924
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 37,
+   "ok": true,
+   "transcript": "All drivers return to base.",
+   "ref": "All drivers return to base.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "return_home",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.53,
+   "asr_s": 0.188,
+   "parse_s": 1.551,
+   "total_s": 1.738
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 38,
+   "ok": true,
+   "transcript": "Head back to the start, we are done for today.",
+   "ref": "Head back to the start, we are done for today.",
+   "wer_err": 0,
+   "wer_n": 10,
+   "got": {
+    "intent": "return_home",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.59,
+   "asr_s": 0.234,
+   "parse_s": 1.791,
+   "total_s": 2.025
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 38,
+   "ok": true,
+   "transcript": "Head back to the start, we are done for today.",
+   "ref": "Head back to the start, we are done for today.",
+   "wer_err": 0,
+   "wer_n": 10,
+   "got": {
+    "intent": "return_home",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.54,
+   "asr_s": 0.235,
+   "parse_s": 1.548,
+   "total_s": 1.784
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 39,
+   "ok": true,
+   "transcript": "Confirm.",
+   "ref": "Confirm.",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "confirm",
+    "stops": [],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 1.49,
+   "asr_s": 0.165,
+   "parse_s": 0.0,
+   "total_s": 0.165
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 39,
+   "ok": true,
+   "transcript": "Confirm.",
+   "ref": "Confirm.",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "confirm",
+    "stops": [],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 1.5,
+   "asr_s": 0.155,
+   "parse_s": 0.0,
+   "total_s": 0.155
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 40,
+   "ok": true,
+   "transcript": "Yes.",
+   "ref": "Yes.",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "confirm",
+    "stops": [],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 1.27,
+   "asr_s": 0.15,
+   "parse_s": 0.0,
+   "total_s": 0.15
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 40,
+   "ok": true,
+   "transcript": "Yes.",
+   "ref": "Yes.",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "confirm",
+    "stops": [],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 1.34,
+   "asr_s": 0.148,
+   "parse_s": 0.0,
+   "total_s": 0.149
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 41,
+   "ok": true,
+   "transcript": "Yeah, that's right.",
+   "ref": "Yeah, that's right.",
+   "wer_err": 0,
+   "wer_n": 3,
+   "got": {
+    "intent": "confirm",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.23,
+   "asr_s": 0.187,
+   "parse_s": 1.857,
+   "total_s": 2.044
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 41,
+   "ok": true,
+   "transcript": "Yeah, that's right.",
+   "ref": "Yeah, that's right.",
+   "wer_err": 0,
+   "wer_n": 3,
+   "got": {
+    "intent": "confirm",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.21,
+   "asr_s": 0.184,
+   "parse_s": 1.461,
+   "total_s": 1.645
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 42,
+   "ok": true,
+   "transcript": "Sounds good. Go for it.",
+   "ref": "Sounds good, go for it.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "confirm",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.71,
+   "asr_s": 0.193,
+   "parse_s": 1.692,
+   "total_s": 1.885
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 42,
+   "ok": true,
+   "transcript": "Sounds good. Go for it.",
+   "ref": "Sounds good, go for it.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "confirm",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.65,
+   "asr_s": 0.193,
+   "parse_s": 1.465,
+   "total_s": 1.657
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 43,
+   "ok": true,
+   "transcript": "No.",
+   "ref": "No.",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "deny",
+    "stops": [],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 1.13,
+   "asr_s": 0.152,
+   "parse_s": 0.0,
+   "total_s": 0.152
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 43,
+   "ok": true,
+   "transcript": "No.",
+   "ref": "No.",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "deny",
+    "stops": [],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 1.14,
+   "asr_s": 0.147,
+   "parse_s": 0.0,
+   "total_s": 0.147
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 44,
+   "ok": true,
+   "transcript": "Nope, that's wrong.",
+   "ref": "Nope, that's wrong.",
+   "wer_err": 0,
+   "wer_n": 3,
+   "got": {
+    "intent": "deny",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.38,
+   "asr_s": 0.182,
+   "parse_s": 1.691,
+   "total_s": 1.873
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 44,
+   "ok": true,
+   "transcript": "Nope, that's wrong.",
+   "ref": "Nope, that's wrong.",
+   "wer_err": 0,
+   "wer_n": 3,
+   "got": {
+    "intent": "deny",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.21,
+   "asr_s": 0.182,
+   "parse_s": 1.463,
+   "total_s": 1.646
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 45,
+   "ok": true,
+   "transcript": "Cancel.",
+   "ref": "Cancel.",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "deny",
+    "stops": [],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 1.41,
+   "asr_s": 0.149,
+   "parse_s": 0.0,
+   "total_s": 0.149
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 45,
+   "ok": true,
+   "transcript": "Cancel.",
+   "ref": "Cancel.",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "deny",
+    "stops": [],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 1.45,
+   "asr_s": 0.151,
+   "parse_s": 0.0,
+   "total_s": 0.152
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 46,
+   "ok": true,
+   "transcript": "Where are you right now?",
+   "ref": "Where are you right now?",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "status",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 1.92,
+   "asr_s": 0.183,
+   "parse_s": 1.775,
+   "total_s": 1.958
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 46,
+   "ok": true,
+   "transcript": "Where are you right now?",
+   "ref": "Where are you right now?",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "status",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 1.85,
+   "asr_s": 0.19,
+   "parse_s": 1.47,
+   "total_s": 1.661
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 47,
+   "ok": true,
+   "transcript": "How many houses do you have left?",
+   "ref": "How many houses do you have left?",
+   "wer_err": 0,
+   "wer_n": 7,
+   "got": {
+    "intent": "status",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.74,
+   "asr_s": 0.201,
+   "parse_s": 1.661,
+   "total_s": 1.862
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 47,
+   "ok": true,
+   "transcript": "How many houses do you have left?",
+   "ref": "How many houses do you have left?",
+   "wer_err": 0,
+   "wer_n": 7,
+   "got": {
+    "intent": "status",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.67,
+   "asr_s": 0.201,
+   "parse_s": 1.47,
+   "total_s": 1.671
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 48,
+   "ok": true,
+   "transcript": "What are you doing?",
+   "ref": "What are you doing?",
+   "wer_err": 0,
+   "wer_n": 4,
+   "got": {
+    "intent": "status",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 1.73,
+   "asr_s": 0.173,
+   "parse_s": 1.651,
+   "total_s": 1.824
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 48,
+   "ok": true,
+   "transcript": "What are you doing?",
+   "ref": "What are you doing?",
+   "wer_err": 0,
+   "wer_n": 4,
+   "got": {
+    "intent": "status",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 1.74,
+   "asr_s": 0.175,
+   "parse_s": 1.476,
+   "total_s": 1.651
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 49,
+   "ok": true,
+   "transcript": "Did you finish the homework for tomorrow?",
+   "ref": "Did you finish the homework for tomorrow?",
+   "wer_err": 0,
+   "wer_n": 7,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.84,
+   "asr_s": 0.201,
+   "parse_s": 2.014,
+   "total_s": 2.214
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 49,
+   "ok": true,
+   "transcript": "Did you finish the homework for tomorrow?",
+   "ref": "Did you finish the homework for tomorrow?",
+   "wer_err": 0,
+   "wer_n": 7,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.9,
+   "asr_s": 0.2,
+   "parse_s": 1.453,
+   "total_s": 1.653
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 50,
+   "ok": true,
+   "transcript": "Thank you.",
+   "ref": "Thank you.",
+   "wer_err": 0,
+   "wer_n": 2,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 1.39,
+   "asr_s": 0.157,
+   "parse_s": 1.617,
+   "total_s": 1.775
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 50,
+   "ok": true,
+   "transcript": "Thank you.",
+   "ref": "Thank you.",
+   "wer_err": 0,
+   "wer_n": 2,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 1.42,
+   "asr_s": 0.159,
+   "parse_s": 1.457,
+   "total_s": 1.616
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 51,
+   "ok": true,
+   "transcript": "I think the Red Team is going to win this weekend.",
+   "ref": "I think the red team is going to win this weekend.",
+   "wer_err": 0,
+   "wer_n": 11,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.34,
+   "asr_s": 0.24,
+   "parse_s": 1.673,
+   "total_s": 1.913
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 51,
+   "ok": true,
+   "transcript": "I think the Red Team is going to win this weekend.",
+   "ref": "I think the red team is going to win this weekend.",
+   "wer_err": 0,
+   "wer_n": 11,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.35,
+   "asr_s": 0.244,
+   "parse_s": 1.447,
+   "total_s": 1.691
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 52,
+   "ok": true,
+   "transcript": "Can you pass me the screwdriver?",
+   "ref": "Can you pass me the screwdriver?",
+   "wer_err": 0,
+   "wer_n": 6,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.54,
+   "asr_s": 0.205,
+   "parse_s": 1.616,
+   "total_s": 1.821
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 52,
+   "ok": true,
+   "transcript": "Can you pass me the screwdriver?",
+   "ref": "Can you pass me the screwdriver?",
+   "wer_err": 0,
+   "wer_n": 6,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.52,
+   "asr_s": 0.201,
+   "parse_s": 1.455,
+   "total_s": 1.656
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 53,
+   "ok": true,
+   "transcript": "Hmm.",
+   "ref": "Hmm.",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 1.13,
+   "asr_s": 0.148,
+   "parse_s": 1.613,
+   "total_s": 1.761
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 53,
+   "ok": true,
+   "transcript": "Hmmm.",
+   "ref": "Hmm.",
+   "wer_err": 1,
+   "wer_n": 1,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 1.31,
+   "asr_s": 0.159,
+   "parse_s": 1.617,
+   "total_s": 1.775
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 54,
+   "ok": true,
+   "transcript": "The lab closes at 6 today.",
+   "ref": "The lab closes at six today.",
+   "wer_err": 0,
+   "wer_n": 6,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.54,
+   "asr_s": 0.194,
+   "parse_s": 1.772,
+   "total_s": 1.966
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 54,
+   "ok": true,
+   "transcript": "The lab closes at 6 today.",
+   "ref": "The lab closes at six today.",
+   "wer_err": 0,
+   "wer_n": 6,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.5,
+   "asr_s": 0.195,
+   "parse_s": 1.471,
+   "total_s": 1.666
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 55,
+   "ok": true,
+   "transcript": "My favorite color is blue.",
+   "ref": "My favorite color is blue.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.36,
+   "asr_s": 0.184,
+   "parse_s": 1.725,
+   "total_s": 1.91
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 55,
+   "ok": true,
+   "transcript": "My favorite color is blue.",
+   "ref": "My favorite color is blue.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.29,
+   "asr_s": 0.185,
+   "parse_s": 1.453,
+   "total_s": 1.638
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 56,
+   "ok": true,
+   "transcript": "you",
+   "ref": "",
+   "wer_err": 1,
+   "wer_n": 0,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 1.5,
+   "asr_s": 0.197,
+   "parse_s": 1.617,
+   "total_s": 1.814
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 56,
+   "ok": true,
+   "transcript": "you",
+   "ref": "",
+   "wer_err": 1,
+   "wer_n": 0,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 1.5,
+   "asr_s": 0.184,
+   "parse_s": 1.453,
+   "total_s": 1.637
+  },
+  {
+   "set": "clean",
+   "voice": "david",
+   "case": 57,
+   "ok": true,
+   "transcript": "Go to the pink house.",
+   "ref": "Go to the pink house.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.04,
+   "asr_s": 0.184,
+   "parse_s": 1.61,
+   "total_s": 1.794
+  },
+  {
+   "set": "clean",
+   "voice": "zira",
+   "case": 57,
+   "ok": true,
+   "transcript": "Go to the pink house.",
+   "ref": "Go to the pink house.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 1.97,
+   "asr_s": 0.183,
+   "parse_s": 1.447,
+   "total_s": 1.63
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 0,
+   "ok": true,
+   "transcript": "red, blue, green.",
+   "ref": "Red, blue, green.",
+   "wer_err": 0,
+   "wer_n": 3,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": -1
+     },
+     {
+      "color": "blue",
+      "number": -1
+     },
+     {
+      "color": "green",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 3.37,
+   "asr_s": 0.187,
+   "parse_s": 0.0,
+   "total_s": 0.187
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 0,
+   "ok": true,
+   "transcript": "red, blue, green.",
+   "ref": "Red, blue, green.",
+   "wer_err": 0,
+   "wer_n": 3,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": -1
+     },
+     {
+      "color": "blue",
+      "number": -1
+     },
+     {
+      "color": "green",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 3.3,
+   "asr_s": 0.188,
+   "parse_s": 0.0,
+   "total_s": 0.188
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 1,
+   "ok": false,
+   "transcript": "red, green, red, green, yellow, one.",
+   "ref": "Red three, then yellow one.",
+   "wer_err": 3,
+   "wer_n": 5,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.37,
+   "asr_s": 0.235,
+   "parse_s": 4.374,
+   "total_s": 4.609
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 1,
+   "ok": true,
+   "transcript": "red, three, then yellow, one.",
+   "ref": "Red three, then yellow one.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": 3
+     },
+     {
+      "color": "yellow",
+      "number": 1
+     }
+    ],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 3.32,
+   "asr_s": 0.211,
+   "parse_s": 0.0,
+   "total_s": 0.211
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 2,
+   "ok": true,
+   "transcript": "Go to the purple house.",
+   "ref": "Go to the purple house.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 2.71,
+   "asr_s": 0.185,
+   "parse_s": 0.0,
+   "total_s": 0.185
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 2,
+   "ok": true,
+   "transcript": "Go to the purple house.",
+   "ref": "Go to the purple house.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 2.66,
+   "asr_s": 0.185,
+   "parse_s": 0.0,
+   "total_s": 0.185
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 3,
+   "ok": true,
+   "transcript": "Um, okay, so I need you to go to the Red House first, and then the Blue One.",
+   "ref": "Um, okay, so I need you to go to the red house first, and then the blue one.",
+   "wer_err": 0,
+   "wer_n": 18,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": -1
+     },
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 6.67,
+   "asr_s": 0.326,
+   "parse_s": 2.692,
+   "total_s": 3.018
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 3,
+   "ok": true,
+   "transcript": "Um, okay, so I need you to go to the Red House first, and then the blue one.",
+   "ref": "Um, okay, so I need you to go to the red house first, and then the blue one.",
+   "wer_err": 0,
+   "wer_n": 18,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": -1
+     },
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 6.59,
+   "asr_s": 0.328,
+   "parse_s": 2.69,
+   "total_s": 3.017
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 4,
+   "ok": false,
+   "transcript": "Can you deliver this package to the greenhouse, please?",
+   "ref": "Can you deliver this package to the green house, please?",
+   "wer_err": 2,
+   "wer_n": 10,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 4.7,
+   "asr_s": 0.231,
+   "parse_s": 1.662,
+   "total_s": 1.893
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 4,
+   "ok": false,
+   "transcript": "Can you deliver this package to the greenhouse, please?",
+   "ref": "Can you deliver this package to the green house, please?",
+   "wer_err": 2,
+   "wer_n": 10,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 4.68,
+   "asr_s": 0.241,
+   "parse_s": 1.445,
+   "total_s": 1.686
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 5,
+   "ok": true,
+   "transcript": "Alright buddy, start with orange, then hit yellow, and finish at red.",
+   "ref": "Alright buddy, start with orange, then hit yellow, and finish at red.",
+   "wer_err": 0,
+   "wer_n": 12,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "orange",
+      "number": -1
+     },
+     {
+      "color": "yellow",
+      "number": -1
+     },
+     {
+      "color": "red",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 6.22,
+   "asr_s": 0.28,
+   "parse_s": 3.097,
+   "total_s": 3.376
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 5,
+   "ok": true,
+   "transcript": "alright buddy, start with orange, then hit yellow, and finish at red.",
+   "ref": "Alright buddy, start with orange, then hit yellow, and finish at red.",
+   "wer_err": 0,
+   "wer_n": 12,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "orange",
+      "number": -1
+     },
+     {
+      "color": "yellow",
+      "number": -1
+     },
+     {
+      "color": "red",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 6.25,
+   "asr_s": 0.276,
+   "parse_s": 3.139,
+   "total_s": 3.416
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 6,
+   "ok": true,
+   "transcript": "First stop is blue number 2, second stop is red number 5.",
+   "ref": "First stop is blue number two, second stop is red number five.",
+   "wer_err": 0,
+   "wer_n": 12,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "blue",
+      "number": 2
+     },
+     {
+      "color": "red",
+      "number": 5
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 5.53,
+   "asr_s": 0.261,
+   "parse_s": 3.466,
+   "total_s": 3.727
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 6,
+   "ok": true,
+   "transcript": "First stop is blue number two, second stop is red number five.",
+   "ref": "First stop is blue number two, second stop is red number five.",
+   "wer_err": 0,
+   "wer_n": 12,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "blue",
+      "number": 2
+     },
+     {
+      "color": "red",
+      "number": 5
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 5.48,
+   "asr_s": 0.26,
+   "parse_s": 3.463,
+   "total_s": 3.722
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 7,
+   "ok": true,
+   "transcript": "I have packages for the yellow house and the purple house.",
+   "ref": "I have packages for the yellow house and the purple house.",
+   "wer_err": 0,
+   "wer_n": 11,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "yellow",
+      "number": -1
+     },
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 4.25,
+   "asr_s": 0.238,
+   "parse_s": 2.636,
+   "total_s": 2.874
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 7,
+   "ok": true,
+   "transcript": "I have packages for the yellow house and the purple house.",
+   "ref": "I have packages for the yellow house and the purple house.",
+   "wer_err": 0,
+   "wer_n": 11,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "yellow",
+      "number": -1
+     },
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 4.23,
+   "asr_s": 0.237,
+   "parse_s": 2.416,
+   "total_s": 2.653
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 8,
+   "ok": true,
+   "transcript": "Take it to house number four, the green one.",
+   "ref": "Take it to house number 4, the green one.",
+   "wer_err": 0,
+   "wer_n": 9,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "green",
+      "number": 4
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 4.18,
+   "asr_s": 0.233,
+   "parse_s": 2.558,
+   "total_s": 2.791
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 8,
+   "ok": true,
+   "transcript": "Take it to house number 4, the green one.",
+   "ref": "Take it to house number 4, the green one.",
+   "wer_err": 0,
+   "wer_n": 9,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "green",
+      "number": 4
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 4.05,
+   "asr_s": 0.23,
+   "parse_s": 2.559,
+   "total_s": 2.789
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 9,
+   "ok": true,
+   "transcript": "Deliver to red one, red two, and then blue.",
+   "ref": "Deliver to red 1, red 2, and then blue.",
+   "wer_err": 0,
+   "wer_n": 9,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": 1
+     },
+     {
+      "color": "red",
+      "number": 2
+     },
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 4.0,
+   "asr_s": 0.243,
+   "parse_s": 0.0,
+   "total_s": 0.243
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 9,
+   "ok": true,
+   "transcript": "Deliver to red one, red two, and then blue.",
+   "ref": "Deliver to red 1, red 2, and then blue.",
+   "wer_err": 0,
+   "wer_n": 9,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": 1
+     },
+     {
+      "color": "red",
+      "number": 2
+     },
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 3.92,
+   "asr_s": 0.235,
+   "parse_s": 0.0,
+   "total_s": 0.235
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 10,
+   "ok": true,
+   "transcript": "So, uh, the route today is green, then orange, then blue, okay.",
+   "ref": "So, uh, the route today is green, then orange, then blue, okay?",
+   "wer_err": 0,
+   "wer_n": 12,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "green",
+      "number": -1
+     },
+     {
+      "color": "orange",
+      "number": -1
+     },
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 6.86,
+   "asr_s": 0.297,
+   "parse_s": 3.138,
+   "total_s": 3.435
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 10,
+   "ok": true,
+   "transcript": "So, uh, the root today is green, then orange, then blue, okay?",
+   "ref": "So, uh, the route today is green, then orange, then blue, okay?",
+   "wer_err": 1,
+   "wer_n": 12,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "green",
+      "number": -1
+     },
+     {
+      "color": "orange",
+      "number": -1
+     },
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 6.95,
+   "asr_s": 0.294,
+   "parse_s": 3.127,
+   "total_s": 3.422
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 11,
+   "ok": true,
+   "transcript": "Please visit the Blue House with the number 7 on it.",
+   "ref": "Please visit the blue house with the number seven on it.",
+   "wer_err": 0,
+   "wer_n": 11,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "blue",
+      "number": 7
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 4.14,
+   "asr_s": 0.238,
+   "parse_s": 2.562,
+   "total_s": 2.8
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 11,
+   "ok": true,
+   "transcript": "Please visit the Blue House with the number 7 on it.",
+   "ref": "Please visit the blue house with the number seven on it.",
+   "wer_err": 0,
+   "wer_n": 11,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "blue",
+      "number": 7
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.98,
+   "asr_s": 0.238,
+   "parse_s": 2.351,
+   "total_s": 2.589
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 12,
+   "ok": true,
+   "transcript": "Head over to yellow and after that go to green.",
+   "ref": "Head over to yellow and after that go to green.",
+   "wer_err": 0,
+   "wer_n": 10,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "yellow",
+      "number": -1
+     },
+     {
+      "color": "green",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.97,
+   "asr_s": 0.228,
+   "parse_s": 2.635,
+   "total_s": 2.862
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 12,
+   "ok": true,
+   "transcript": "Head over to yellow and after that go to green.",
+   "ref": "Head over to yellow and after that go to green.",
+   "wer_err": 0,
+   "wer_n": 10,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "yellow",
+      "number": -1
+     },
+     {
+      "color": "green",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.79,
+   "asr_s": 0.229,
+   "parse_s": 2.422,
+   "total_s": 2.651
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 13,
+   "ok": true,
+   "transcript": "Okay robot, your deliveries are red, then green, then purple.",
+   "ref": "Okay robot, your deliveries are red, then green, then purple.",
+   "wer_err": 0,
+   "wer_n": 10,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": -1
+     },
+     {
+      "color": "green",
+      "number": -1
+     },
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 6.1,
+   "asr_s": 0.264,
+   "parse_s": 3.088,
+   "total_s": 3.352
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 13,
+   "ok": true,
+   "transcript": "Okay robot, your deliveries are red, then green, then purple.",
+   "ref": "Okay robot, your deliveries are red, then green, then purple.",
+   "wer_err": 0,
+   "wer_n": 10,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": -1
+     },
+     {
+      "color": "green",
+      "number": -1
+     },
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 6.02,
+   "asr_s": 0.259,
+   "parse_s": 2.873,
+   "total_s": 3.132
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 14,
+   "ok": true,
+   "transcript": "Go to red, no wait, blue.",
+   "ref": "Go to red, no wait, blue.",
+   "wer_err": 0,
+   "wer_n": 6,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.83,
+   "asr_s": 0.214,
+   "parse_s": 2.183,
+   "total_s": 2.397
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 14,
+   "ok": true,
+   "transcript": "Go to red, no wait, blue.",
+   "ref": "Go to red, no wait, blue.",
+   "wer_err": 0,
+   "wer_n": 6,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.81,
+   "asr_s": 0.212,
+   "parse_s": 1.967,
+   "total_s": 2.179
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 15,
+   "ok": false,
+   "transcript": "green, then yellow, sorry, I meant green, then orange",
+   "ref": "Green then yellow, sorry, I meant green then orange.",
+   "wer_err": 0,
+   "wer_n": 9,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "green",
+      "number": -1
+     },
+     {
+      "color": "orange",
+      "number": -1
+     }
+    ],
+    "position": 0
+   },
+   "source": "llm",
+   "audio_s": 4.99,
+   "asr_s": 0.249,
+   "parse_s": 2.715,
+   "total_s": 2.964
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 15,
+   "ok": false,
+   "transcript": "green then yellow, sorry, I meant green then orange",
+   "ref": "Green then yellow, sorry, I meant green then orange.",
+   "wer_err": 0,
+   "wer_n": 9,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "green",
+      "number": -1
+     },
+     {
+      "color": "orange",
+      "number": -1
+     }
+    ],
+    "position": 0
+   },
+   "source": "llm",
+   "audio_s": 5.06,
+   "asr_s": 0.233,
+   "parse_s": 2.71,
+   "total_s": 2.943
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 16,
+   "ok": true,
+   "transcript": "Red 3, actually make that red 4.",
+   "ref": "Red three, actually make that red four.",
+   "wer_err": 0,
+   "wer_n": 7,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": 4
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 4.04,
+   "asr_s": 0.215,
+   "parse_s": 2.562,
+   "total_s": 2.777
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 16,
+   "ok": true,
+   "transcript": "red, red, three, actually make that red, four.",
+   "ref": "Red three, actually make that red four.",
+   "wer_err": 1,
+   "wer_n": 7,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "red",
+      "number": 4
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.96,
+   "asr_s": 0.249,
+   "parse_s": 2.562,
+   "total_s": 2.81
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 17,
+   "ok": true,
+   "transcript": "start at purple, um, no, start at blue, then purple.",
+   "ref": "Start at purple, um, no, start at blue, then purple.",
+   "wer_err": 0,
+   "wer_n": 10,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "blue",
+      "number": -1
+     },
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 6.19,
+   "asr_s": 0.266,
+   "parse_s": 2.638,
+   "total_s": 2.905
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 17,
+   "ok": true,
+   "transcript": "start at purple, um, no, start at blue, then purple.",
+   "ref": "Start at purple, um, no, start at blue, then purple.",
+   "wer_err": 0,
+   "wer_n": 10,
+   "got": {
+    "intent": "new_order",
+    "stops": [
+     {
+      "color": "blue",
+      "number": -1
+     },
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 6.08,
+   "asr_s": 0.27,
+   "parse_s": 2.418,
+   "total_s": 2.687
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 18,
+   "ok": true,
+   "transcript": "Also stop by the yellow house at the end.",
+   "ref": "Also stop by the yellow house at the end.",
+   "wer_err": 0,
+   "wer_n": 9,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "yellow",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.75,
+   "asr_s": 0.22,
+   "parse_s": 2.706,
+   "total_s": 2.925
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 18,
+   "ok": true,
+   "transcript": "Also stop by the yellow house at the end.",
+   "ref": "Also stop by the yellow house at the end.",
+   "wer_err": 0,
+   "wer_n": 9,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "yellow",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.67,
+   "asr_s": 0.22,
+   "parse_s": 2.08,
+   "total_s": 2.301
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 19,
+   "ok": true,
+   "transcript": "Add orange to the list.",
+   "ref": "Add orange to the list.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "orange",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.72,
+   "asr_s": 0.185,
+   "parse_s": 2.256,
+   "total_s": 2.441
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 19,
+   "ok": true,
+   "transcript": "Add orange to the list.",
+   "ref": "Add orange to the list.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "orange",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.71,
+   "asr_s": 0.186,
+   "parse_s": 2.077,
+   "total_s": 2.264
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 20,
+   "ok": true,
+   "transcript": "Before you go to blue, swing by purple.",
+   "ref": "Before you go to blue, swing by purple.",
+   "wer_err": 0,
+   "wer_n": 8,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": 0
+   },
+   "source": "llm",
+   "audio_s": 4.04,
+   "asr_s": 0.221,
+   "parse_s": 2.301,
+   "total_s": 2.522
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 20,
+   "ok": true,
+   "transcript": "Before you go to blue, swing by purple.",
+   "ref": "Before you go to blue, swing by purple.",
+   "wer_err": 0,
+   "wer_n": 8,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "purple",
+      "number": -1
+     }
+    ],
+    "position": 0
+   },
+   "source": "llm",
+   "audio_s": 4.08,
+   "asr_s": 0.222,
+   "parse_s": 2.073,
+   "total_s": 2.294
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 21,
+   "ok": true,
+   "transcript": "There is one more package, for green number 6.",
+   "ref": "There is one more package, for green number 6.",
+   "wer_err": 0,
+   "wer_n": 9,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "green",
+      "number": 6
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 4.5,
+   "asr_s": 0.236,
+   "parse_s": 2.68,
+   "total_s": 2.916
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 21,
+   "ok": true,
+   "transcript": "There is one more package for green number six.",
+   "ref": "There is one more package, for green number 6.",
+   "wer_err": 0,
+   "wer_n": 9,
+   "got": {
+    "intent": "add_stops",
+    "stops": [
+     {
+      "color": "green",
+      "number": 6
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 4.54,
+   "asr_s": 0.225,
+   "parse_s": 2.678,
+   "total_s": 2.903
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 22,
+   "ok": true,
+   "transcript": "Skip the greenhouse.",
+   "ref": "Skip the green house.",
+   "wer_err": 2,
+   "wer_n": 4,
+   "got": {
+    "intent": "remove_stop",
+    "stops": [
+     {
+      "color": "green",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.65,
+   "asr_s": 0.173,
+   "parse_s": 2.173,
+   "total_s": 2.346
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 22,
+   "ok": true,
+   "transcript": "Skip the greenhouse.",
+   "ref": "Skip the green house.",
+   "wer_err": 2,
+   "wer_n": 4,
+   "got": {
+    "intent": "remove_stop",
+    "stops": [
+     {
+      "color": "green",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.65,
+   "asr_s": 0.176,
+   "parse_s": 1.999,
+   "total_s": 2.175
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 23,
+   "ok": true,
+   "transcript": "Never mind about Blue 3, they are not home.",
+   "ref": "Never mind about blue three, they are not home.",
+   "wer_err": 0,
+   "wer_n": 9,
+   "got": {
+    "intent": "remove_stop",
+    "stops": [
+     {
+      "color": "blue",
+      "number": 3
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 4.2,
+   "asr_s": 0.23,
+   "parse_s": 2.608,
+   "total_s": 2.838
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 23,
+   "ok": true,
+   "transcript": "Never mind about Blue 3, they are not home.",
+   "ref": "Never mind about blue three, they are not home.",
+   "wer_err": 0,
+   "wer_n": 9,
+   "got": {
+    "intent": "remove_stop",
+    "stops": [
+     {
+      "color": "blue",
+      "number": 3
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 4.32,
+   "asr_s": 0.238,
+   "parse_s": 2.371,
+   "total_s": 2.61
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 24,
+   "ok": true,
+   "transcript": "Take red off the list.",
+   "ref": "Take red off the list.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "remove_stop",
+    "stops": [
+     {
+      "color": "red",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.71,
+   "asr_s": 0.185,
+   "parse_s": 2.18,
+   "total_s": 2.365
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 24,
+   "ok": true,
+   "transcript": "Take red off the list.",
+   "ref": "Take red off the list.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "remove_stop",
+    "stops": [
+     {
+      "color": "red",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.67,
+   "asr_s": 0.189,
+   "parse_s": 2.007,
+   "total_s": 2.196
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 25,
+   "ok": true,
+   "transcript": "Don't go to the blue one anymore.",
+   "ref": "Don't go to the blue one anymore.",
+   "wer_err": 0,
+   "wer_n": 7,
+   "got": {
+    "intent": "remove_stop",
+    "stops": [
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.17,
+   "asr_s": 0.213,
+   "parse_s": 2.237,
+   "total_s": 2.45
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 25,
+   "ok": true,
+   "transcript": "Don't go to the blue one anymore.",
+   "ref": "Don't go to the blue one anymore.",
+   "wer_err": 0,
+   "wer_n": 7,
+   "got": {
+    "intent": "remove_stop",
+    "stops": [
+     {
+      "color": "blue",
+      "number": -1
+     }
+    ],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.15,
+   "asr_s": 0.213,
+   "parse_s": 2.0,
+   "total_s": 2.213
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 26,
+   "ok": true,
+   "transcript": "Cancel the whole order.",
+   "ref": "Cancel the whole order.",
+   "wer_err": 0,
+   "wer_n": 4,
+   "got": {
+    "intent": "cancel_order",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.63,
+   "asr_s": 0.178,
+   "parse_s": 1.725,
+   "total_s": 1.904
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 26,
+   "ok": true,
+   "transcript": "Cancel the whole order.",
+   "ref": "Cancel the whole order.",
+   "wer_err": 0,
+   "wer_n": 4,
+   "got": {
+    "intent": "cancel_order",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.62,
+   "asr_s": 0.178,
+   "parse_s": 1.552,
+   "total_s": 1.73
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 27,
+   "ok": true,
+   "transcript": "The customer canceled, forget all the deliveries.",
+   "ref": "The customer cancelled, forget all the deliveries.",
+   "wer_err": 1,
+   "wer_n": 7,
+   "got": {
+    "intent": "cancel_order",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 4.51,
+   "asr_s": 0.217,
+   "parse_s": 1.777,
+   "total_s": 1.993
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 27,
+   "ok": true,
+   "transcript": "The customer cancelled. Forget all the deliveries.",
+   "ref": "The customer cancelled, forget all the deliveries.",
+   "wer_err": 0,
+   "wer_n": 7,
+   "got": {
+    "intent": "cancel_order",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 4.41,
+   "asr_s": 0.216,
+   "parse_s": 1.779,
+   "total_s": 1.995
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 28,
+   "ok": true,
+   "transcript": "Scrap everything.",
+   "ref": "Scrap everything.",
+   "wer_err": 0,
+   "wer_n": 2,
+   "got": {
+    "intent": "cancel_order",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.45,
+   "asr_s": 0.172,
+   "parse_s": 1.726,
+   "total_s": 1.897
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 28,
+   "ok": true,
+   "transcript": "scrap everything",
+   "ref": "Scrap everything.",
+   "wer_err": 0,
+   "wer_n": 2,
+   "got": {
+    "intent": "cancel_order",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.48,
+   "asr_s": 0.154,
+   "parse_s": 1.726,
+   "total_s": 1.88
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 29,
+   "ok": true,
+   "transcript": "Stop.",
+   "ref": "Stop!",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "stop",
+    "stops": [],
+    "position": -1
+   },
+   "source": "keyword",
+   "audio_s": 1.99,
+   "asr_s": 0.153,
+   "parse_s": 0.0,
+   "total_s": 0.153
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 29,
+   "ok": true,
+   "transcript": "stop.",
+   "ref": "Stop!",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "stop",
+    "stops": [],
+    "position": -1
+   },
+   "source": "keyword",
+   "audio_s": 2.06,
+   "asr_s": 0.152,
+   "parse_s": 0.0,
+   "total_s": 0.152
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 30,
+   "ok": true,
+   "transcript": "halt.",
+   "ref": "Halt.",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "stop",
+    "stops": [],
+    "position": -1
+   },
+   "source": "keyword",
+   "audio_s": 1.93,
+   "asr_s": 0.15,
+   "parse_s": 0.0,
+   "total_s": 0.15
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 30,
+   "ok": false,
+   "transcript": "Walt.",
+   "ref": "Halt.",
+   "wer_err": 1,
+   "wer_n": 1,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 1.99,
+   "asr_s": 0.151,
+   "parse_s": 1.651,
+   "total_s": 1.801
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 31,
+   "ok": true,
+   "transcript": "Hold on a second. Stop right there.",
+   "ref": "Hold on a second, stop right there.",
+   "wer_err": 0,
+   "wer_n": 7,
+   "got": {
+    "intent": "stop",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.87,
+   "asr_s": 0.213,
+   "parse_s": 1.698,
+   "total_s": 1.911
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 31,
+   "ok": true,
+   "transcript": "Hold on a second. Stop right there.",
+   "ref": "Hold on a second, stop right there.",
+   "wer_err": 0,
+   "wer_n": 7,
+   "got": {
+    "intent": "stop",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.81,
+   "asr_s": 0.212,
+   "parse_s": 1.473,
+   "total_s": 1.685
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 32,
+   "ok": true,
+   "transcript": "Whoa, whoa, whoa, hold up.",
+   "ref": "Whoa whoa whoa, hold up.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "stop",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.17,
+   "asr_s": 0.237,
+   "parse_s": 1.703,
+   "total_s": 1.94
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 32,
+   "ok": true,
+   "transcript": "Whoa, whoa, whoa, hold up.",
+   "ref": "Whoa whoa whoa, hold up.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "stop",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.1,
+   "asr_s": 0.233,
+   "parse_s": 1.471,
+   "total_s": 1.704
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 33,
+   "ok": true,
+   "transcript": "Okay, keep going.",
+   "ref": "Okay, keep going.",
+   "wer_err": 0,
+   "wer_n": 3,
+   "got": {
+    "intent": "resume",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.95,
+   "asr_s": 0.177,
+   "parse_s": 1.65,
+   "total_s": 1.827
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 33,
+   "ok": true,
+   "transcript": "Okay, keep going.",
+   "ref": "Okay, keep going.",
+   "wer_err": 0,
+   "wer_n": 3,
+   "got": {
+    "intent": "resume",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.95,
+   "asr_s": 0.176,
+   "parse_s": 1.473,
+   "total_s": 1.649
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 34,
+   "ok": true,
+   "transcript": "You can continue now.",
+   "ref": "You can continue now.",
+   "wer_err": 0,
+   "wer_n": 4,
+   "got": {
+    "intent": "resume",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.56,
+   "asr_s": 0.176,
+   "parse_s": 1.653,
+   "total_s": 1.829
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 34,
+   "ok": true,
+   "transcript": "You can continue now.",
+   "ref": "You can continue now.",
+   "wer_err": 0,
+   "wer_n": 4,
+   "got": {
+    "intent": "resume",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.56,
+   "asr_s": 0.177,
+   "parse_s": 1.471,
+   "total_s": 1.649
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 35,
+   "ok": true,
+   "transcript": "Go ahead and carry on with the root.",
+   "ref": "Go ahead and carry on with the route.",
+   "wer_err": 1,
+   "wer_n": 8,
+   "got": {
+    "intent": "resume",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.29,
+   "asr_s": 0.209,
+   "parse_s": 1.703,
+   "total_s": 1.912
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 35,
+   "ok": true,
+   "transcript": "Go ahead and carry on with the root.",
+   "ref": "Go ahead and carry on with the route.",
+   "wer_err": 1,
+   "wer_n": 8,
+   "got": {
+    "intent": "resume",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.17,
+   "asr_s": 0.211,
+   "parse_s": 1.477,
+   "total_s": 1.688
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 36,
+   "ok": true,
+   "transcript": "Come back home.",
+   "ref": "Come back home.",
+   "wer_err": 0,
+   "wer_n": 3,
+   "got": {
+    "intent": "return_home",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.27,
+   "asr_s": 0.168,
+   "parse_s": 1.725,
+   "total_s": 1.893
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 36,
+   "ok": true,
+   "transcript": "Come back home.",
+   "ref": "Come back home.",
+   "wer_err": 0,
+   "wer_n": 3,
+   "got": {
+    "intent": "return_home",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.4,
+   "asr_s": 0.169,
+   "parse_s": 1.55,
+   "total_s": 1.718
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 37,
+   "ok": true,
+   "transcript": "All drivers return to base.",
+   "ref": "All drivers return to base.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "return_home",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.08,
+   "asr_s": 0.186,
+   "parse_s": 1.723,
+   "total_s": 1.908
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 37,
+   "ok": true,
+   "transcript": "All drivers return to base.",
+   "ref": "All drivers return to base.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "return_home",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.13,
+   "asr_s": 0.193,
+   "parse_s": 1.549,
+   "total_s": 1.741
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 38,
+   "ok": true,
+   "transcript": "Head back to the start, we are done for today.",
+   "ref": "Head back to the start, we are done for today.",
+   "wer_err": 0,
+   "wer_n": 10,
+   "got": {
+    "intent": "return_home",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 4.19,
+   "asr_s": 0.237,
+   "parse_s": 1.777,
+   "total_s": 2.014
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 38,
+   "ok": true,
+   "transcript": "Head back to the start, we are done for today.",
+   "ref": "Head back to the start, we are done for today.",
+   "wer_err": 0,
+   "wer_n": 10,
+   "got": {
+    "intent": "return_home",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 4.14,
+   "asr_s": 0.24,
+   "parse_s": 1.55,
+   "total_s": 1.79
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 39,
+   "ok": true,
+   "transcript": "Confirm.",
+   "ref": "Confirm.",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "confirm",
+    "stops": [],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 2.09,
+   "asr_s": 0.157,
+   "parse_s": 0.0,
+   "total_s": 0.158
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 39,
+   "ok": true,
+   "transcript": "Confirm.",
+   "ref": "Confirm.",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "confirm",
+    "stops": [],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 2.1,
+   "asr_s": 0.157,
+   "parse_s": 0.0,
+   "total_s": 0.157
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 40,
+   "ok": true,
+   "transcript": "Yes.",
+   "ref": "Yes.",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "confirm",
+    "stops": [],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 1.88,
+   "asr_s": 0.157,
+   "parse_s": 0.0,
+   "total_s": 0.157
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 40,
+   "ok": true,
+   "transcript": "Yes.",
+   "ref": "Yes.",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "confirm",
+    "stops": [],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 1.94,
+   "asr_s": 0.151,
+   "parse_s": 0.0,
+   "total_s": 0.151
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 41,
+   "ok": true,
+   "transcript": "Yeah, that's right.",
+   "ref": "Yeah, that's right.",
+   "wer_err": 0,
+   "wer_n": 3,
+   "got": {
+    "intent": "confirm",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.83,
+   "asr_s": 0.184,
+   "parse_s": 1.848,
+   "total_s": 2.032
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 41,
+   "ok": true,
+   "transcript": "Yeah, that's right.",
+   "ref": "Yeah, that's right.",
+   "wer_err": 0,
+   "wer_n": 3,
+   "got": {
+    "intent": "confirm",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.81,
+   "asr_s": 0.188,
+   "parse_s": 1.467,
+   "total_s": 1.655
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 42,
+   "ok": true,
+   "transcript": "Sounds good. Go for it.",
+   "ref": "Sounds good, go for it.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "confirm",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.31,
+   "asr_s": 0.194,
+   "parse_s": 1.694,
+   "total_s": 1.888
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 42,
+   "ok": true,
+   "transcript": "Sounds good. Go for it.",
+   "ref": "Sounds good, go for it.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "confirm",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.25,
+   "asr_s": 0.192,
+   "parse_s": 1.535,
+   "total_s": 1.728
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 43,
+   "ok": true,
+   "transcript": "No.",
+   "ref": "No.",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "deny",
+    "stops": [],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 1.73,
+   "asr_s": 0.169,
+   "parse_s": 0.0,
+   "total_s": 0.169
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 43,
+   "ok": true,
+   "transcript": "No.",
+   "ref": "No.",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "deny",
+    "stops": [],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 1.74,
+   "asr_s": 0.153,
+   "parse_s": 0.0,
+   "total_s": 0.153
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 44,
+   "ok": true,
+   "transcript": "Nope, that's wrong.",
+   "ref": "Nope, that's wrong.",
+   "wer_err": 0,
+   "wer_n": 3,
+   "got": {
+    "intent": "deny",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.98,
+   "asr_s": 0.189,
+   "parse_s": 1.723,
+   "total_s": 1.912
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 44,
+   "ok": true,
+   "transcript": "No, that's wrong.",
+   "ref": "Nope, that's wrong.",
+   "wer_err": 1,
+   "wer_n": 3,
+   "got": {
+    "intent": "deny",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.81,
+   "asr_s": 0.192,
+   "parse_s": 1.706,
+   "total_s": 1.897
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 45,
+   "ok": true,
+   "transcript": "Cancel.",
+   "ref": "Cancel.",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "deny",
+    "stops": [],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 2.01,
+   "asr_s": 0.153,
+   "parse_s": 0.0,
+   "total_s": 0.153
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 45,
+   "ok": true,
+   "transcript": "cancel",
+   "ref": "Cancel.",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "deny",
+    "stops": [],
+    "position": -1
+   },
+   "source": "rules",
+   "audio_s": 2.04,
+   "asr_s": 0.145,
+   "parse_s": 0.0,
+   "total_s": 0.145
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 46,
+   "ok": true,
+   "transcript": "Where are you right now?",
+   "ref": "Where are you right now?",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "status",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.52,
+   "asr_s": 0.185,
+   "parse_s": 1.769,
+   "total_s": 1.954
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 46,
+   "ok": true,
+   "transcript": "Where are you right now?",
+   "ref": "Where are you right now?",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "status",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.45,
+   "asr_s": 0.183,
+   "parse_s": 1.472,
+   "total_s": 1.655
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 47,
+   "ok": true,
+   "transcript": "How many houses do you have left?",
+   "ref": "How many houses do you have left?",
+   "wer_err": 0,
+   "wer_n": 7,
+   "got": {
+    "intent": "status",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.34,
+   "asr_s": 0.206,
+   "parse_s": 1.656,
+   "total_s": 1.862
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 47,
+   "ok": true,
+   "transcript": "How many houses do you have left?",
+   "ref": "How many houses do you have left?",
+   "wer_err": 0,
+   "wer_n": 7,
+   "got": {
+    "intent": "status",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.27,
+   "asr_s": 0.202,
+   "parse_s": 1.476,
+   "total_s": 1.679
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 48,
+   "ok": true,
+   "transcript": "What are you doing?",
+   "ref": "What are you doing?",
+   "wer_err": 0,
+   "wer_n": 4,
+   "got": {
+    "intent": "status",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.33,
+   "asr_s": 0.177,
+   "parse_s": 1.648,
+   "total_s": 1.825
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 48,
+   "ok": true,
+   "transcript": "What are you doing?",
+   "ref": "What are you doing?",
+   "wer_err": 0,
+   "wer_n": 4,
+   "got": {
+    "intent": "status",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.33,
+   "asr_s": 0.179,
+   "parse_s": 1.474,
+   "total_s": 1.653
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 49,
+   "ok": true,
+   "transcript": "Did you finish the homework for tomorrow?",
+   "ref": "Did you finish the homework for tomorrow?",
+   "wer_err": 0,
+   "wer_n": 7,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.44,
+   "asr_s": 0.201,
+   "parse_s": 2.048,
+   "total_s": 2.249
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 49,
+   "ok": true,
+   "transcript": "Did you finish the homework for tomorrow?",
+   "ref": "Did you finish the homework for tomorrow?",
+   "wer_err": 0,
+   "wer_n": 7,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.5,
+   "asr_s": 0.207,
+   "parse_s": 1.441,
+   "total_s": 1.648
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 50,
+   "ok": true,
+   "transcript": "Thank you.",
+   "ref": "Thank you.",
+   "wer_err": 0,
+   "wer_n": 2,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 1.99,
+   "asr_s": 0.158,
+   "parse_s": 1.608,
+   "total_s": 1.766
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 50,
+   "ok": true,
+   "transcript": "Thank you.",
+   "ref": "Thank you.",
+   "wer_err": 0,
+   "wer_n": 2,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.02,
+   "asr_s": 0.159,
+   "parse_s": 1.441,
+   "total_s": 1.6
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 51,
+   "ok": true,
+   "transcript": "I think the red team is going to win this weekend.",
+   "ref": "I think the red team is going to win this weekend.",
+   "wer_err": 0,
+   "wer_n": 11,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.94,
+   "asr_s": 0.236,
+   "parse_s": 1.658,
+   "total_s": 1.893
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 51,
+   "ok": true,
+   "transcript": "I think the red team is going to win this weekend.",
+   "ref": "I think the red team is going to win this weekend.",
+   "wer_err": 0,
+   "wer_n": 11,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.96,
+   "asr_s": 0.236,
+   "parse_s": 1.439,
+   "total_s": 1.676
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 52,
+   "ok": true,
+   "transcript": "Can you pass me the screwdriver?",
+   "ref": "Can you pass me the screwdriver?",
+   "wer_err": 0,
+   "wer_n": 6,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.13,
+   "asr_s": 0.203,
+   "parse_s": 1.61,
+   "total_s": 1.814
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 52,
+   "ok": true,
+   "transcript": "Can you pass me the screwdriver?",
+   "ref": "Can you pass me the screwdriver?",
+   "wer_err": 0,
+   "wer_n": 6,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.12,
+   "asr_s": 0.206,
+   "parse_s": 1.438,
+   "total_s": 1.644
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 53,
+   "ok": true,
+   "transcript": "Hmm.",
+   "ref": "Hmm.",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 1.73,
+   "asr_s": 0.15,
+   "parse_s": 1.603,
+   "total_s": 1.753
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 53,
+   "ok": true,
+   "transcript": "Hmm.",
+   "ref": "Hmm.",
+   "wer_err": 0,
+   "wer_n": 1,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 1.91,
+   "asr_s": 0.15,
+   "parse_s": 1.444,
+   "total_s": 1.595
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 54,
+   "ok": true,
+   "transcript": "The lab closes at 6 today.",
+   "ref": "The lab closes at six today.",
+   "wer_err": 0,
+   "wer_n": 6,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.15,
+   "asr_s": 0.195,
+   "parse_s": 1.761,
+   "total_s": 1.956
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 54,
+   "ok": true,
+   "transcript": "The lab closes at 6 today.",
+   "ref": "The lab closes at six today.",
+   "wer_err": 0,
+   "wer_n": 6,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 3.1,
+   "asr_s": 0.194,
+   "parse_s": 1.47,
+   "total_s": 1.664
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 55,
+   "ok": true,
+   "transcript": "My favorite color is blue.",
+   "ref": "My favorite color is blue.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.96,
+   "asr_s": 0.188,
+   "parse_s": 1.707,
+   "total_s": 1.895
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 55,
+   "ok": true,
+   "transcript": "My favorite color is blue.",
+   "ref": "My favorite color is blue.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.89,
+   "asr_s": 0.191,
+   "parse_s": 1.44,
+   "total_s": 1.631
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 56,
+   "ok": true,
+   "transcript": "\u266a\u266a",
+   "ref": "",
+   "wer_err": 0,
+   "wer_n": 0,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.1,
+   "asr_s": 0.167,
+   "parse_s": 1.603,
+   "total_s": 1.77
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 56,
+   "ok": true,
+   "transcript": "\u266a\u266a",
+   "ref": "",
+   "wer_err": 0,
+   "wer_n": 0,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.1,
+   "asr_s": 0.166,
+   "parse_s": 1.445,
+   "total_s": 1.611
+  },
+  {
+   "set": "noisy",
+   "voice": "david",
+   "case": 57,
+   "ok": true,
+   "transcript": "Go to the pink house.",
+   "ref": "Go to the pink house.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.64,
+   "asr_s": 0.185,
+   "parse_s": 1.602,
+   "total_s": 1.788
+  },
+  {
+   "set": "noisy",
+   "voice": "zira",
+   "case": 57,
+   "ok": true,
+   "transcript": "Go to the pink house.",
+   "ref": "Go to the pink house.",
+   "wer_err": 0,
+   "wer_n": 5,
+   "got": {
+    "intent": "none",
+    "stops": [],
+    "position": -1
+   },
+   "source": "llm",
+   "audio_s": 2.57,
+   "asr_s": 0.189,
+   "parse_s": 1.437,
+   "total_s": 1.626
+  }
+ ]
+}

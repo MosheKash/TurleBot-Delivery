@@ -1,0 +1,1 @@
+{"status": "fail", "failed": ["clipseg"], "qwen": "qwen3.5-4b-q4_k_m.gguf", "whisper": "base.en", "clipseg": "torch", "order": "w,l,c"}

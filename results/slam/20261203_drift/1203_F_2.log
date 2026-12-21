@@ -1,0 +1,11 @@
+[INFO] [1796327547.461615954] [slam_toolbox]: Node using stack size 40000000
+[INFO] [1796327547.787151826] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[INFO] [1796327547.788097183] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1796327554.470802442] [rosbag2_storage]: Opened database '/root/ros2_ws/bags/drive1/drive1_0.db3' for READ_ONLY.
+[INFO] [1796327554.470977684] [rosbag2_player]: Set rate to 1
+[INFO] [1796327554.493604693] [rosbag2_storage]: Opened database '/root/ros2_ws/bags/drive1/drive1_0.db3' for READ_ONLY.
+[WARN] [1796327555.493003950] [scan_normalizer]: no /odom covering the scan; publishing it without deskew
+Info: clipped range threshold to be within minimum and maximum range!
+Registering sensor: [Custom Described Lidar]
+saved 3251
+1203_F_2 done

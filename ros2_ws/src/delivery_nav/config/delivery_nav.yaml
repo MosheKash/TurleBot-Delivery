@@ -1,0 +1,15 @@
+mission:
+  ros__parameters:
+    # Nothing moves until a person presses "Start auto-mapping" (/arena/explore).
+    # `enabled` (bool, default false) is set by the launch arg / -p enabled:=true, not here:
+    # false = the arena driver plans but never drives (every goal fails "driver not enabled").
+    driver: arena             # arena (arena_nav Driver, drives the robot) | fake (waits only)
+    houses_source: semantic   # semantic (/semantic_map/houses) | fake (fake_houses at 0,0)
+    approach_gap_m: 0.05      # arena: arena_nav Driver approach_gap (0 = off)
+    stop_distance_m: 0.20     # robot center to house face. Lidar is blind under 0.12 m.
+    dwell_s: 3.0              # wait at the house before reporting it done
+    time_limit_s: 300.0       # fallback per order (pauses while stopped); then remaining houses
+                              # fail 'time_limit' and it goes home. 0 = no limit
+    fake_houses: [red, green, blue, purple]   # houses_source: fake only
+    fake_explore_s: 5.0       # driver: fake only
+    fake_drive_s: 5.0

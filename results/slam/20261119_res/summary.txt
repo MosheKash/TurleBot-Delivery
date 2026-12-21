@@ -1,0 +1,13 @@
+label | scan_hz | processed_hz | processed_frac_of_scans | scan_to_pose_ms_median | scan_to_pose_ms_p95 | map_period_s_mean | map_period_s_max | slam_cpu_pct | slam_rss_mb_last
+---|---|---|---|---|---|---|---|---|---
+b1440_r1.0 | 7.68 | 7.7 | 1.003 | 75.0 | 99.5 | 1.0 | 1.03 | 103.9 | 61.2
+b1440_r1.0_fine | 8.25 | 0.0 | 0.0 | nan | nan | nan | nan | nan | nan
+b1440_r1.5 | 7.96 | 7.95 | 0.997 | 75.9 | 102.0 | 1.0 | 1.03 | 104.7 | 60.1
+b1440_r2.5 | 8.88 | 8.9 | 1.003 | 72.6 | 95.7 | 1.0 | 1.01 | 114.7 | 61.5
+b360_r2.5 | 9.09 | 9.11 | 1.003 | 53.7 | 75.8 | 1.0 | 1.01 | 55.0 | 46.2
+
+b1440_r1.0.yaml {'res_cm': 1.0, 'cells': '198x184', 'occ_m2': 0.108, 'wall_cm': 1.72, 'blobs': 12, 'free_m2': 1.54}
+b1440_r1.5.yaml {'res_cm': 1.5, 'cells': '132x122', 'occ_m2': 0.134, 'wall_cm': 2.17, 'blobs': 9, 'free_m2': 1.53}
+b1440_r2.5.yaml {'res_cm': 2.5, 'cells': '93x88', 'occ_m2': 0.273, 'wall_cm': 4.15, 'blobs': 9, 'free_m2': 1.54}
+b360_r2.5.yaml {'res_cm': 2.5, 'cells': '78x74', 'occ_m2': 0.212, 'wall_cm': 3.46, 'blobs': 10, 'free_m2': 1.53}
+[bench] results in /root/ros2_ws/bench_results/res_20261119_211352

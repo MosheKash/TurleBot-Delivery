@@ -1,0 +1,4 @@
+# Raw recordings and benchmark data are stored with Git LFS; docs and small configs stay plain text.
+data/** filter=lfs diff=lfs merge=lfs -text
+data/**/*.md !filter !diff !merge text
+data/**/*.yaml !filter !diff !merge text

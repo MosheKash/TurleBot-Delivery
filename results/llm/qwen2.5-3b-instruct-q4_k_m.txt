@@ -1,0 +1,58 @@
+FAIL [llm] 'Can you deliver this package to the green house, please?'
+     want new_order [{'color': 'green', 'number': -1}]
+     got  none  
+FAIL [llm] 'Head over to yellow and after that go to green.'
+     want new_order [{'color': 'yellow', 'number': -1}, {'color': 'green', 'number': -1}]
+     got  add_stops yellow green 
+FAIL [llm] 'Okay robot, your deliveries are red, then green, then purple.'
+     want new_order [{'color': 'red', 'number': -1}, {'color': 'green', 'number': -1}, {'color': 'purple', 'number': -1}]
+     got  confirm  
+FAIL [llm] 'Green then yellow, sorry, I meant green then orange.'
+     want new_order [{'color': 'green', 'number': -1}, {'color': 'orange', 'number': -1}]
+     got  add_stops green orange 
+FAIL [llm] 'Red three, actually make that red four.'
+     want new_order [{'color': 'red', 'number': 4}]
+     got  add_stops red4 
+FAIL [llm] 'There is one more package, for green number 6.'
+     want add_stops [{'color': 'green', 'number': 6}]
+     got  new_order green6 
+FAIL [llm] 'Skip the green house.'
+     want remove_stop [{'color': 'green', 'number': -1}]
+     got  add_stops green 
+FAIL [llm] 'Never mind about blue three, they are not home.'
+     want remove_stop [{'color': 'blue', 'number': 3}]
+     got  add_stops purple 
+FAIL [llm] "Don't go to the blue one anymore."
+     want remove_stop [{'color': 'blue', 'number': -1}]
+     got  add_stops blue 
+FAIL [llm] 'Okay, keep going.'
+     want resume []
+     got  confirm  
+FAIL [llm] 'Go ahead and carry on with the route.'
+     want resume []
+     got  confirm  
+FAIL [llm] "Nope, that's wrong."
+     want deny []
+     got  none  
+FAIL [llm] 'Thank you.'
+     want none []
+     got  confirm  
+FAIL [llm] 'Go to the pink house.'
+     want none []
+     got  new_order purple 
+
+44/58 passed (76%)  model=qwen2.5-3b-instruct-q4_k_m rules=True
+  add_stops     3/4
+  cancel_order  3/3
+  confirm       4/4
+  deny          2/3
+  new_order     13/18
+  none          7/9
+  remove_stop   1/4
+  resume        1/3
+  return_home   3/3
+  status        3/3
+  stop          4/4
+  time [keyword] n= 2 mean=0.00s p90=0.00s max=0.00s
+  time [llm    ] n=47 mean=1.48s p90=2.21s max=2.81s
+  time [rules  ] n= 9 mean=0.00s p90=0.00s max=0.00s

@@ -1,0 +1,8 @@
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+NvMapMemAllocInternalTagged: 1074810371 error 12
+NvMapMemHandleAlloc: error 0
+[11/16/2026-07:40:41] [TRT] [E] 1: [defaultAllocator.cpp::allocate::20] Error Code 1: Cuda Runtime (out of memory)
+[11/16/2026-07:40:41] [TRT] [E] 2: [safeDeserialize.cpp::load::345] Error Code 2: OutOfMemory (no further information)
+[11/16/2026-07:40:41] [TRT] [E] 4: [runtime.cpp::deserializeCudaEngine::65] Error Code 4: Internal Error (Engine deserialization failed.)
+AttributeError: 'NoneType' object has no attribute 'create_execution_context'

@@ -1,0 +1,25 @@
+NV Power Mode: MODE_20W_6CORE
+8
+SOC family:tegra194  Machine:NVIDIA Jetson Xavier NX Developer Kit
+Online CPUs: 0-5
+cpu0:  Online=1 Governor=schedutil MinFreq=1420800 MaxFreq=1420800 CurrentFreq=1420800 IdleStates: C1=0 c6=0 
+cpu1:  Online=1 Governor=schedutil MinFreq=1420800 MaxFreq=1420800 CurrentFreq=1420800 IdleStates: C1=0 c6=0 
+cpu2:  Online=1 Governor=schedutil MinFreq=1420800 MaxFreq=1420800 CurrentFreq=1420800 IdleStates: C1=0 c6=0 
+cpu3:  Online=1 Governor=schedutil MinFreq=1420800 MaxFreq=1420800 CurrentFreq=1420800 IdleStates: C1=0 c6=0 
+cpu4:  Online=1 Governor=schedutil MinFreq=1420800 MaxFreq=1420800 CurrentFreq=1420800 IdleStates: C1=0 c6=0 
+cpu5:  Online=1 Governor=schedutil MinFreq=1420800 MaxFreq=1420800 CurrentFreq=1420800 IdleStates: C1=0 c6=0 
+GPU MinFreq=1109250000 MaxFreq=1109250000 CurrentFreq=1109250000
+EMC MinFreq=204000000 MaxFreq=1866000000 CurrentFreq=1866000000 FreqOverride=1
+DLA0_CORE:   Online=1 MinFreq=0 MaxFreq=1100800000 CurrentFreq=1100800000
+DLA0_FALCON: Online=1 MinFreq=0 MaxFreq=640000000 CurrentFreq=640000000
+DLA1_CORE:   Online=1 MinFreq=0 MaxFreq=1100800000 CurrentFreq=1100800000
+DLA1_FALCON: Online=1 MinFreq=0 MaxFreq=640000000 CurrentFreq=640000000
+PVA0_VPS0: Online=1 MinFreq=0 MaxFreq=819200000 CurrentFreq=819200000
+PVA0_VPS1: Online=1 MinFreq=0 MaxFreq=819200000 CurrentFreq=819200000
+PVA0_AXI:  Online=1 MinFreq=0 MaxFreq=601600000 CurrentFreq=601600000
+PVA1_VPS0: Online=1 MinFreq=0 MaxFreq=819200000 CurrentFreq=819200000
+PVA1_VPS1: Online=1 MinFreq=0 MaxFreq=819200000 CurrentFreq=819200000
+PVA1_AXI:  Online=1 MinFreq=0 MaxFreq=601600000 CurrentFreq=601600000
+CVNAS MinFreq=0 MaxFreq=576000000 CurrentFreq=576000000
+FAN Dynamic Speed control=inactive hwmon4_pwm1=255
+NV Power Mode: MODE_20W_6CORE

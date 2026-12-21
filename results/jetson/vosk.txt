@@ -1,0 +1,15 @@
+audio: assets/jfk.wav (11.00 s), chunk 200 ms
+
+=== vosk vosk-model-small-en-us-0.15 ===
+load: 2.81 s
+transcribe: median 3421.3 ms  RTF 0.311  (3.2x real time)
+per 200 ms chunk: median 45.9 ms, p95 202.4 ms; final result 23.1 ms after audio ends
+text: and so my fellow americans ask not what your country can do for you ask what you can do for your country
+
+=== vosk vosk-model-en-us-0.22-lgraph ===
+load: 5.50 s
+transcribe: median 18518.2 ms  RTF 1.683  (0.6x real time)
+per 200 ms chunk: median 210.6 ms, p95 924.4 ms; final result 343.2 ms after audio ends
+text: and so my fellow american ask not what your country can do for you ask what you can do for your country
+
+wrote results/vosk.json

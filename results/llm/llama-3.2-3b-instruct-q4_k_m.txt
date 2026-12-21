@@ -1,0 +1,52 @@
+FAIL [llm] 'Um, okay, so I need you to go to the red house first, and then the blue one.'
+     want new_order [{'color': 'red', 'number': -1}, {'color': 'blue', 'number': -1}]
+     got  new_order red blue3 
+FAIL [llm] 'I have packages for the yellow house and the purple house.'
+     want new_order [{'color': 'yellow', 'number': -1}, {'color': 'purple', 'number': -1}]
+     got  add_stops yellow purple 
+FAIL [llm] 'Take it to house number 4, the green one.'
+     want new_order [{'color': 'green', 'number': 4}]
+     got  add_stops green4 
+FAIL [llm] 'Head over to yellow and after that go to green.'
+     want new_order [{'color': 'yellow', 'number': -1}, {'color': 'green', 'number': -1}]
+     got  add_stops yellow green 
+FAIL [llm] 'Green then yellow, sorry, I meant green then orange.'
+     want new_order [{'color': 'green', 'number': -1}, {'color': 'orange', 'number': -1}]
+     got  add_stops orange 
+FAIL [llm] 'Red three, actually make that red four.'
+     want new_order [{'color': 'red', 'number': 4}]
+     got  add_stops red4 
+FAIL [llm] "Don't go to the blue one anymore."
+     want remove_stop [{'color': 'blue', 'number': -1}]
+     got  remove_stop blue3 
+FAIL [llm] 'Whoa whoa whoa, hold up.'
+     want stop []
+     got  none  
+FAIL [llm] "Yeah, that's right."
+     want confirm []
+     got  none  
+FAIL [llm] 'Sounds good, go for it.'
+     want confirm []
+     got  new_order red blue3 green 
+FAIL [llm] "Nope, that's wrong."
+     want deny []
+     got  none  
+FAIL [llm] 'What are you doing?'
+     want status []
+     got  none  
+
+46/58 passed (79%)  model=llama-3.2-3b-instruct-q4_k_m rules=True
+  add_stops     4/4
+  cancel_order  3/3
+  confirm       2/4
+  deny          2/3
+  new_order     12/18
+  none          9/9
+  remove_stop   3/4
+  resume        3/3
+  return_home   3/3
+  status        2/3
+  stop          3/4
+  time [keyword] n= 2 mean=0.00s p90=0.00s max=0.00s
+  time [llm    ] n=47 mean=1.53s p90=2.27s max=2.92s
+  time [rules  ] n= 9 mean=0.00s p90=0.00s max=0.00s

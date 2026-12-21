@@ -1,0 +1,4 @@
+{"t": 1794810750.7214181, "label": "baseline", "total": 6833, "avail": 5201, "used": 1632, "swap_used": 3, "cached": 1451, "nvmap": 0, "rss": {"desktop": 197.6}}
+{"t": 1794810757.5816207, "label": "clipseg", "total": 6833, "avail": 4974, "used": 1859, "swap_used": 3, "cached": 1524, "nvmap": 0, "rss": {"desktop": 197.6, "clipseg": 254.1}}
+{"t": 1794810920.0738852, "label": "clipseg_eval", "total": 6833, "avail": 4958, "used": 1875, "swap_used": 3, "cached": 1528, "nvmap": 0, "rss": {"desktop": 197.6, "clipseg": 267.2}}
+{"t": 1794810920.4533648, "label": "end", "total": 6833, "avail": 4958, "used": 1875, "swap_used": 3, "cached": 1528, "nvmap": 0, "rss": {"desktop": 197.6, "clipseg": 267.2}}

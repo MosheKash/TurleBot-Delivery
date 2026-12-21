@@ -1,0 +1,9 @@
+/home/admin/ENEE408I/venv/lib/python3.8/site-packages/transformers/image_processing_utils.py:41: UserWarning: The following named arguments are not valid for `ViTImageProcessor.preprocess` and were ignored: 'padding'
+  return self.preprocess(images, **kwargs)
+device=cuda torch=2.1.0a0+41361538.nv23.06
+load: 28.11 s
+[fp32_1prompt] forward: 175.1 ms (5.7 FPS)  full pipeline: 195.1 ms (5.1 FPS)
+[fp32_4prompt] forward: 709.2 ms (1.4 FPS)  full pipeline: 773.3 ms (1.3 FPS)
+[fp16_1prompt] forward: 67.5 ms (14.8 FPS)  full pipeline: 84.9 ms (11.8 FPS)
+[fp16_4prompt] forward: 173.0 ms (5.8 FPS)  full pipeline: 238.6 ms (4.2 FPS)
+wrote results/clipseg.json

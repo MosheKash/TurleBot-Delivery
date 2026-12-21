@@ -1,0 +1,28 @@
+[INFO] [1796327371.892095940] [slam_toolbox]: Node using stack size 40000000
+[INFO] [1796327372.214473715] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[INFO] [1796327372.215439201] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1796327379.626262003] [rosbag2_storage]: Opened database '/root/ros2_ws/bags/drive1/drive1_0.db3' for READ_ONLY.
+[INFO] [1796327379.626441059] [rosbag2_player]: Set rate to 1
+[INFO] [1796327379.674053145] [rosbag2_storage]: Opened database '/root/ros2_ws/bags/drive1/drive1_0.db3' for READ_ONLY.
+[WARN] [1796327379.680730157] [tf2_buffer]: Detected jump back in time. Clearing TF buffer.
+[WARN] [1796327379.925500764] [scan_normalizer]: no /odom covering the scan; publishing it without deskew
+Info: clipped range threshold to be within minimum and maximum range!
+Registering sensor: [Custom Described Lidar]
+saved 3262
+Traceback (most recent call last):
+  File "/root/ros2_ws/replay/odom_tf_off.py", line 32, in <module>
+    rclpy.spin(n)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+    executor.spin_once()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 812, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 809, in _spin_once_impl
+    raise handler.exception()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/task.py", line 309, in _execute_coroutine_step
+    result = coro.send(None)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 478, in handler
+    arg = take_from_wait_list(entity)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 400, in _take_subscription
+    msg_info = sub.handle.take_message(sub.msg_type, sub.raw)
+RuntimeError: Unable to convert call argument to Python object (compile in debug mode for details)
+1203_F_1 done

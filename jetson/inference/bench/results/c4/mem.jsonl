@@ -1,0 +1,6 @@
+{"t": 1794814726.479011, "label": "baseline", "total": 6833, "avail": 5374, "used": 1459, "swap_used": 266, "cached": 247, "nvmap": 0, "rss": {"desktop": 69.6}}
+{"t": 1794814758.7779558, "label": "whisper", "total": 6833, "avail": 4891, "used": 1942, "swap_used": 265, "cached": 872, "nvmap": 0, "rss": {"desktop": 69.7, "whisper": 1271.6, "adapter": 16.8}}
+{"t": 1794814821.2452028, "label": "llm", "total": 6833, "avail": 1075, "used": 5759, "swap_used": 265, "cached": 981, "nvmap": 0, "rss": {"desktop": 69.7, "whisper": 1271.6, "adapter": 16.4, "llm": 4353.4}}
+{"t": 1794814844.6289752, "label": "clipseg_fail", "total": 6833, "avail": 923, "used": 5910, "swap_used": 300, "cached": 488, "nvmap": 0, "rss": {"desktop": 66.1, "whisper": 1040.9, "adapter": 6.1, "llm": 4232.8}}
+{"t": 1794815395.7481472, "label": "voice_done", "total": 6833, "avail": 558, "used": 6276, "swap_used": 288, "cached": 349, "nvmap": 0, "rss": {"desktop": 66.4, "whisper": 1036.6, "adapter": 9.8, "llm": 4662.5}}
+{"t": 1794815396.6235456, "label": "end", "total": 6833, "avail": 557, "used": 6276, "swap_used": 288, "cached": 349, "nvmap": 0, "rss": {"desktop": 66.4, "whisper": 1036.6, "adapter": 9.8, "llm": 4662.5}}

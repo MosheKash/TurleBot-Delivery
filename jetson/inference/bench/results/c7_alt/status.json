@@ -1,0 +1,1 @@
+{"status": "fail", "failed": ["llm"], "qwen": "qwen3.5-4b-q3_k_m.gguf", "whisper": "base.en-q5_1", "clipseg": "trt", "order": "c,w,l"}
